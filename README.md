@@ -1,4 +1,4 @@
-# Hengzijin
+# hengzi
 
 **Control · Learning · Autonomous Systems**
 
