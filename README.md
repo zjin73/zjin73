@@ -7,17 +7,11 @@
 
 </div>
 
-- My research interests lie at the intersection of **Control Theory, Applied Mathematics, and AI Agents**.
+- Hi, I’m hengzi.
+  
+- I work at the intersection of **control theory**, **applied mathematics**, and **agent workflows** — spanning research, teaching, and technical writing.
 
-- I focus on **System Identification, Optimization, Multi-Agent Systems, and Learning-based Control**.
-
-- I seek to integrate *mathematical modeling, learning algorithms, and feedback mechanisms* to develop reliable and verifiable autonomous systems.
-
-- My previous work includes **Robot Motion Planning and Aircraft Design**, spanning theoretical derivations, algorithm development, and engineering implementations.
-
-- I enjoy sharing knowledge through *technical writing, mathematical derivations, open-source projects, and teaching materials*.
-
-> From understanding mathematical principles to building systems that work.
+- I enjoy sharing knowledge through **technical writing and teaching materials**.
 
 <br>
 
