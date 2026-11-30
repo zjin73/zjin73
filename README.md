@@ -28,7 +28,7 @@ nodes, links, labels, colors, or animation.
 ===============================================================================
 -->
 <div align="center">
-  <!-- <img src="./assets/pixel-divider.svg" width="900" alt="" /> -->
+  <img src="./assets/pixel-divider.svg" width="900" alt="" />
   <!-- <img src="./assets/pixel-header-system.svg" width="900" alt="System view" /> -->
   <br/>
   <img src="./assets/network.svg" width="900" alt="Pixel network illustrating models, decisions, control, and feedback" />
