@@ -1,31 +1,28 @@
 #!/usr/bin/env python3
-"""Update the generated repository module in README.md.\n\nThe block is refreshed hourly by GitHub Actions.\n"""
+"""Generate pixel repository cards and update their README module."""
 
 from __future__ import annotations
 
 import html
 import json
 import os
-import urllib.parse
+import re
+import textwrap
 import urllib.request
 from pathlib import Path
 
 OWNER = "zjin73"
 README = Path("README.md")
+CARD_DIR = Path("assets/repositories")
 START = "<!-- AUTO-REPOSITORIES:START -->"
 END = "<!-- AUTO-REPOSITORIES:END -->"
 EXCLUDED = {OWNER.lower()}
-COLORS = ["38bdf8", "34d399", "a78bfa", "fbbf24", "22d3ee", "f472b6"]
-
-
-def shield_text(value: str) -> str:
-    return value.replace("-", "--").replace("_", "__").replace(" ", "_")
+COLORS = ["#38bdf8", "#34d399", "#a78bfa", "#fbbf24", "#22d3ee", "#f472b6"]
 
 
 def load_repositories() -> list[dict]:
-    url = f"https://api.github.com/users/{OWNER}/repos?type=owner&sort=updated&per_page=100"
     request = urllib.request.Request(
-        url,
+        f"https://api.github.com/users/{OWNER}/repos?type=owner&sort=updated&per_page=100",
         headers={
             "Accept": "application/vnd.github+json",
             "Authorization": f"Bearer {os.environ.get('GITHUB_TOKEN', '')}",
@@ -35,10 +32,8 @@ def load_repositories() -> list[dict]:
     )
     with urllib.request.urlopen(request, timeout=30) as response:
         repos = json.load(response)
-
     return [
-        repo
-        for repo in repos
+        repo for repo in repos
         if not repo["private"]
         and not repo["archived"]
         and not repo["fork"]
@@ -46,54 +41,82 @@ def load_repositories() -> list[dict]:
     ]
 
 
-def repository_cell(repo: dict, index: int) -> str:
-    name = repo["name"]
-    language = repo.get("language") or "Repository"
-    description = html.escape(repo.get("description") or "")
-    url = repo["html_url"]
-    stars = repo.get("stargazers_count", 0)
-    updated = repo["updated_at"][:10]
+def slug(name: str) -> str:
+    value = re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
+    return value or "repository"
+
+
+def card_svg(repo: dict, index: int) -> str:
     color = COLORS[index % len(COLORS)]
-    badge = (
-        "https://img.shields.io/badge/"
-        f"{shield_text(name)}-{shield_text(language)}-{color}"
-        "?style=for-the-badge&logo=github&logoColor=08111f&labelColor=e2e8f0"
-    )
+    name = html.escape(repo["name"])
+    language = html.escape(repo.get("language") or "FILES")
+    updated = repo["updated_at"][:10]
+    stars = repo.get("stargazers_count", 0)
+    description = repo.get("description") or " "
+    lines = textwrap.wrap(description, width=48)[:2] or [" "]
+    desc_1 = html.escape(lines[0])
+    desc_2 = html.escape(lines[1] if len(lines) > 1 else " ")
 
-    lines = [
-        '    <td width="50%" valign="top">',
-        f'      <a href="{url}"><img src="{badge}" alt="{html.escape(name)}" /></a><br/><br/>',
-    ]
-    if description:
-        lines.append(f"      {description}<br/>")
-    lines.append(f"      <sub><code>UPDATED {updated}</code> · <code>★ {stars}</code></sub>")
-    lines.append("    </td>")
-    return "\n".join(lines)
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 150" width="430" height="150" role="img" aria-label="{name}">
+  <style>
+    .mono{{font-family:ui-monospace,'SFMono-Regular','Cascadia Code','Fira Code',Menlo,Monaco,Consolas,monospace}}
+    @keyframes blink{{0%,49%{{opacity:1}}50%,100%{{opacity:.25}}}}
+    .blink{{animation:blink 1.7s steps(1,end) infinite}}
+    @media (prefers-reduced-motion:reduce){{.blink{{animation:none}}}}
+  </style>
+  <rect width="430" height="150" rx="3" fill="#080e1e"/>
+  <rect x="2" y="2" width="426" height="146" fill="none" stroke="#1e293b" stroke-width="2" shape-rendering="crispEdges"/>
+  <rect x="14" y="14" width="8" height="8" fill="{color}" shape-rendering="crispEdges"/>
+  <text x="30" y="23" fill="#64748b" font-size="10" letter-spacing=".8" class="mono">PUBLIC REPOSITORY</text>
+  <rect x="396" y="13" width="8" height="12" fill="{color}" class="blink" shape-rendering="crispEdges"/>
+  <text x="16" y="52" fill="#f8fafc" font-size="17" font-weight="800" class="mono">{name}</text>
+  <rect x="16" y="61" width="398" height="2" fill="{color}" opacity=".7" shape-rendering="crispEdges"/>
+  <text x="16" y="84" fill="#cbd5e1" font-size="11.5" class="mono">{desc_1}</text>
+  <text x="16" y="101" fill="#cbd5e1" font-size="11.5" class="mono">{desc_2}</text>
+  <text x="16" y="132" fill="{color}" font-size="10.5" class="mono">{language}</text>
+  <text x="118" y="132" fill="#64748b" font-size="10.5" class="mono">UPDATED {updated}</text>
+  <text x="356" y="132" fill="#fbbf24" font-size="10.5" class="mono">STAR {stars}</text>
+</svg>
+"""
 
 
-def render(repos: list[dict]) -> str:
+def write_cards(repos: list[dict]) -> list[tuple[dict, str]]:
+    CARD_DIR.mkdir(parents=True, exist_ok=True)
+    expected = set()
+    cards = []
+    for index, repo in enumerate(repos):
+        filename = f"{slug(repo['name'])}.svg"
+        expected.add(filename)
+        (CARD_DIR / filename).write_text(card_svg(repo, index), encoding="utf-8")
+        cards.append((repo, filename))
+    for existing in CARD_DIR.glob("*.svg"):
+        if existing.name not in expected:
+            existing.unlink()
+    return cards
+
+
+def render(cards: list[tuple[dict, str]]) -> str:
     rows = []
-    for row_start in range(0, len(repos), 2):
-        cells = [
-            repository_cell(repo, row_start + offset)
-            for offset, repo in enumerate(repos[row_start : row_start + 2])
-        ]
-        if len(cells) == 1:
-            cells.append('    <td width="50%"></td>')
-        rows.append("  <tr>\n" + "\n".join(cells) + "\n  </tr>")
-
-    table = "<table>\n" + "\n".join(rows) + "\n</table>" if rows else "<p>No public repositories to display.</p>"
-    return f"{START}\n{table}\n{END}"
+    for row_start in range(0, len(cards), 2):
+        items = []
+        for repo, filename in cards[row_start : row_start + 2]:
+            items.append(
+                f'  <a href="{repo["html_url"]}"><img src="./assets/repositories/{filename}" '
+                f'width="430" alt="{html.escape(repo["name"])}" /></a>'
+            )
+        rows.append('<p align="center">\n' + "\n".join(items) + "\n</p>")
+    body = "\n".join(rows) if rows else "<p>No public repositories to display.</p>"
+    return f"{START}\n{body}\n{END}"
 
 
 def main() -> None:
     text = README.read_text(encoding="utf-8")
     if START not in text or END not in text:
         raise RuntimeError("README repository markers are missing.")
-
     before, remainder = text.split(START, 1)
     _, after = remainder.split(END, 1)
-    README.write_text(before + render(load_repositories()) + after, encoding="utf-8")
+    repositories = load_repositories()
+    README.write_text(before + render(write_cards(repositories)) + after, encoding="utf-8")
 
 
 if __name__ == "__main__":
