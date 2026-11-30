@@ -86,8 +86,8 @@
 
   <!-- Paragraph 2: Ideas & Direction -->
   <text x="170" y="366" fill="#a78bfa" font-size="11.5" font-weight="700" class="mono">[ IDEAS &amp; DIRECTION ]</text>
-  <text x="170" y="386" fill="#cbd5e1" font-size="12.5" class="mono">I care about bringing mathematical rigor from system identification and</text>
-  <text x="170" y="404" fill="#cbd5e1" font-size="12.5" class="mono">control into multi-agent systems so they stay verifiable and reliable.</text>
+  <text x="170" y="386" fill="#cbd5e1" font-size="12.5" class="mono">I care about bringing mathematical rigor from system identification and control theory</text>
+  <text x="170" y="404" fill="#cbd5e1" font-size="12.5" class="mono">into multi-agent systems so they stay verifiable and reliable.</text>
 
   <!-- Paragraph 3: Past Work -->
   <text x="170" y="432" fill="#fbbf24" font-size="11.5" font-weight="700" class="mono">[ PAST WORK ]</text>
