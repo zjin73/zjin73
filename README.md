@@ -34,7 +34,7 @@ nodes, links, labels, colors, or animation.
   <img src="./assets/network.svg" width="900" alt="Pixel network illustrating models, decisions, control, and feedback" />
   <img src="./assets/pixel-divider.svg" width="900" alt="" />
   <!-- <img src="./assets/pixel-header-contributions.svg" width="900" alt="Contributions" /> -->
-  <br/><br/>
+  <br/>
 <!--
 ===============================================================================
 MODULE 02 — REPOSITORIES / 仓库模块
@@ -96,7 +96,7 @@ FEATURED-REPOSITORIES:END -->
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zjin73/zjin73/output/github-contribution-grid-snake.svg" />
     <img src="https://raw.githubusercontent.com/zjin73/zjin73/output/github-contribution-grid-snake.svg" alt="Animated GitHub contribution snake" />
   </picture>
-  <br/><br/>
+  <br/>
   <!--
   [ZH] 页面底部像素状态条。修改时编辑 assets/pixel-footer.svg。
   [EN] Pixel status strip at the bottom. Edit assets/pixel-footer.svg to change it.
