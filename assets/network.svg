@@ -1,29 +1,64 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 180" role="img" aria-labelledby="title desc">
-<title id="title">Connected systems</title>
-<desc id="desc">A gently animated network representing interaction and feedback between autonomous systems.</desc>
-<style>
-.edge{fill:none;stroke:#aac6bd;stroke-width:2}
-.flow{fill:none;stroke:#398673;stroke-width:2;stroke-dasharray:5 23;animation:flow 12s linear infinite}
-.node{fill:#f4f8f5;stroke:#398673;stroke-width:2}
-.halo{fill:#81b5a4;opacity:.18;transform-box:fill-box;transform-origin:center;animation:breathe 6s ease-in-out infinite}
-@keyframes flow{to{stroke-dashoffset:-112}}
-@keyframes breathe{50%{transform:scale(1.22);opacity:.08}}
-@media(prefers-reduced-motion:reduce){.flow,.halo{animation:none}}
-</style>
-<rect width="900" height="180" rx="12" fill="#f1f6f3"/>
-<g class="edge">
-<path d="M65 100L185 45L300 115L450 60L590 120L720 45L835 95"/>
-<path d="M65 100L185 145L300 115L450 145L590 120L720 145L835 95"/>
-<path d="M185 45L185 145M450 60L450 145M720 45L720 145M185 45L450 60L720 45"/>
-</g>
-<path class="flow" d="M65 100L185 45L300 115L450 60L590 120L720 45L835 95"/>
-<path class="flow" d="M835 95L720 145L590 120L450 145L300 115L185 145L65 100"/>
-<g class="halo"><circle cx="450" cy="60" r="24"/></g>
-<g class="node">
-<circle cx="65" cy="100" r="7"/><circle cx="185" cy="45" r="9"/>
-<circle cx="185" cy="145" r="6"/><circle cx="300" cy="115" r="10"/>
-<circle cx="450" cy="60" r="12"/><circle cx="450" cy="145" r="7"/>
-<circle cx="590" cy="120" r="10"/><circle cx="720" cy="45" r="9"/>
-<circle cx="720" cy="145" r="6"/><circle cx="835" cy="95" r="7"/>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 230" width="900" height="230" role="img" aria-label="A gently animated pixel-art network illustrating connected systems and feedback">
+  <rect x="0" y="0" width="900" height="230" rx="8" fill="#080e1e"/>
+  <rect x="2" y="2" width="896" height="226" rx="7" fill="none" stroke="#1e293b" stroke-width="2"/>
+
+  <text x="20" y="24" fill="#64748b" font-size="11" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', 'Fira Code', Menlo, Monaco, Consolas, monospace" letter-spacing="1">FEEDBACK TOPOLOGY // MODELS · DATA · DECISION · CONTROL</text>
+  <text x="734" y="24" fill="#34d399" font-size="11" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', 'Fira Code', Menlo, Monaco, Consolas, monospace">[ CLOSED-LOOP ACTIVE ]</text>
+
+  <path id="edge_0" d="M168 115 H214 V64 H240" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-opacity="0.45" stroke-dasharray="6,6" shape-rendering="crispEdges"/><rect x="-4" y="-4" width="8" height="8" fill="#38bdf8" opacity="0" shape-rendering="crispEdges"><set attributeName="opacity" to="1" begin="0s"/><animateMotion dur="2.6s" begin="0s" repeatCount="indefinite"><mpath href="#edge_0"/></animateMotion></rect><path id="edge_1" d="M168 115 H214 V166 H240" fill="none" stroke="#a78bfa" stroke-width="2.5" stroke-opacity="0.45" stroke-dasharray="6,6" shape-rendering="crispEdges"/><rect x="-4" y="-4" width="8" height="8" fill="#a78bfa" opacity="0" shape-rendering="crispEdges"><set attributeName="opacity" to="1" begin="0.4s"/><animateMotion dur="3.0s" begin="0.4s" repeatCount="indefinite"><mpath href="#edge_1"/></animateMotion></rect><path id="edge_2" d="M360 64 H438 V105 H480" fill="none" stroke="#34d399" stroke-width="2.5" stroke-opacity="0.45" stroke-dasharray="6,6" shape-rendering="crispEdges"/><rect x="-4" y="-4" width="8" height="8" fill="#34d399" opacity="0" shape-rendering="crispEdges"><set attributeName="opacity" to="1" begin="0.2s"/><animateMotion dur="2.4s" begin="0.2s" repeatCount="indefinite"><mpath href="#edge_2"/></animateMotion></rect><path id="edge_3" d="M360 166 H438 V125 H480" fill="none" stroke="#a78bfa" stroke-width="2.5" stroke-opacity="0.45" stroke-dasharray="6,6" shape-rendering="crispEdges"/><rect x="-4" y="-4" width="8" height="8" fill="#a78bfa" opacity="0" shape-rendering="crispEdges"><set attributeName="opacity" to="1" begin="0.8s"/><animateMotion dur="2.8s" begin="0.8s" repeatCount="indefinite"><mpath href="#edge_3"/></animateMotion></rect><path id="edge_4" d="M600 115 H706" fill="none" stroke="#fbbf24" stroke-width="2.5" stroke-opacity="0.45" stroke-dasharray="6,6" shape-rendering="crispEdges"/><rect x="-4" y="-4" width="8" height="8" fill="#fbbf24" opacity="0" shape-rendering="crispEdges"><set attributeName="opacity" to="1" begin="0.3s"/><animateMotion dur="2.2s" begin="0.3s" repeatCount="indefinite"><mpath href="#edge_4"/></animateMotion></rect><path id="edge_5" d="M770 144 V204 H110 V144" fill="none" stroke="#34d399" stroke-width="2.5" stroke-opacity="0.45" stroke-dasharray="6,6" shape-rendering="crispEdges"/><rect x="-4" y="-4" width="8" height="8" fill="#34d399" opacity="0" shape-rendering="crispEdges"><set attributeName="opacity" to="1" begin="0.0s"/><animateMotion dur="5.2s" begin="0.0s" repeatCount="indefinite"><mpath href="#edge_5"/></animateMotion></rect>
+
+  <rect x="372" y="194" width="156" height="20" fill="#080e1e" stroke="#34d399" stroke-width="1.5" shape-rendering="crispEdges"/>
+  <text x="450" y="208" text-anchor="middle" fill="#34d399" font-size="10.5" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', 'Fira Code', Menlo, Monaco, Consolas, monospace">&lt;&lt; FEEDBACK y(t) &lt;&lt;</text>
+
+  
+    <g>
+      <rect x="55" y="91" width="118" height="56" fill="#020617" shape-rendering="crispEdges"/>
+      <rect x="51" y="87" width="118" height="56" fill="#0f172a" stroke="#38bdf8" stroke-width="2" shape-rendering="crispEdges"/>
+      <rect x="51" y="87" width="118" height="6" fill="#38bdf8" opacity="0.85" shape-rendering="crispEdges"/>
+      <rect x="59" y="101" width="6" height="6" fill="#38bdf8" shape-rendering="crispEdges">
+        <animate attributeName="opacity" values="0.3;1;0.3" dur="2s" begin="0.0s" repeatCount="indefinite"/>
+      </rect>
+      <text x="114" y="117" text-anchor="middle" fill="#f8fafc" font-size="12" font-weight="700" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', 'Fira Code', Menlo, Monaco, Consolas, monospace">SYS ID</text>
+      <text x="114" y="133" text-anchor="middle" fill="#38bdf8" font-size="10" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', 'Fira Code', Menlo, Monaco, Consolas, monospace">MODELS</text>
+    </g>
+    <g>
+      <rect x="245" y="40" width="118" height="56" fill="#020617" shape-rendering="crispEdges"/>
+      <rect x="241" y="36" width="118" height="56" fill="#0f172a" stroke="#34d399" stroke-width="2" shape-rendering="crispEdges"/>
+      <rect x="241" y="36" width="118" height="6" fill="#34d399" opacity="0.85" shape-rendering="crispEdges"/>
+      <rect x="249" y="50" width="6" height="6" fill="#34d399" shape-rendering="crispEdges">
+        <animate attributeName="opacity" values="0.3;1;0.3" dur="2s" begin="0.35s" repeatCount="indefinite"/>
+      </rect>
+      <text x="304" y="66" text-anchor="middle" fill="#f8fafc" font-size="12" font-weight="700" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', 'Fira Code', Menlo, Monaco, Consolas, monospace">MPC CTRL</text>
+      <text x="304" y="82" text-anchor="middle" fill="#34d399" font-size="10" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', 'Fira Code', Menlo, Monaco, Consolas, monospace">OPTIMIZE</text>
+    </g>
+    <g>
+      <rect x="245" y="142" width="118" height="56" fill="#020617" shape-rendering="crispEdges"/>
+      <rect x="241" y="138" width="118" height="56" fill="#0f172a" stroke="#a78bfa" stroke-width="2" shape-rendering="crispEdges"/>
+      <rect x="241" y="138" width="118" height="6" fill="#a78bfa" opacity="0.85" shape-rendering="crispEdges"/>
+      <rect x="249" y="152" width="6" height="6" fill="#a78bfa" shape-rendering="crispEdges">
+        <animate attributeName="opacity" values="0.3;1;0.3" dur="2s" begin="0.7s" repeatCount="indefinite"/>
+      </rect>
+      <text x="304" y="168" text-anchor="middle" fill="#f8fafc" font-size="12" font-weight="700" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', 'Fira Code', Menlo, Monaco, Consolas, monospace">AI AGENT</text>
+      <text x="304" y="184" text-anchor="middle" fill="#a78bfa" font-size="10" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', 'Fira Code', Menlo, Monaco, Consolas, monospace">PLANNING</text>
+    </g>
+    <g>
+      <rect x="485" y="91" width="118" height="56" fill="#020617" shape-rendering="crispEdges"/>
+      <rect x="481" y="87" width="118" height="56" fill="#0f172a" stroke="#fbbf24" stroke-width="2" shape-rendering="crispEdges"/>
+      <rect x="481" y="87" width="118" height="6" fill="#fbbf24" opacity="0.85" shape-rendering="crispEdges"/>
+      <rect x="489" y="101" width="6" height="6" fill="#fbbf24" shape-rendering="crispEdges">
+        <animate attributeName="opacity" values="0.3;1;0.3" dur="2s" begin="1.05s" repeatCount="indefinite"/>
+      </rect>
+      <text x="544" y="117" text-anchor="middle" fill="#f8fafc" font-size="12" font-weight="700" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', 'Fira Code', Menlo, Monaco, Consolas, monospace">ROBOTICS</text>
+      <text x="544" y="133" text-anchor="middle" fill="#fbbf24" font-size="10" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', 'Fira Code', Menlo, Monaco, Consolas, monospace">MOTION</text>
+    </g>
+    <g>
+      <rect x="715" y="91" width="118" height="56" fill="#020617" shape-rendering="crispEdges"/>
+      <rect x="711" y="87" width="118" height="56" fill="#0f172a" stroke="#22d3ee" stroke-width="2" shape-rendering="crispEdges"/>
+      <rect x="711" y="87" width="118" height="6" fill="#22d3ee" opacity="0.85" shape-rendering="crispEdges"/>
+      <rect x="719" y="101" width="6" height="6" fill="#22d3ee" shape-rendering="crispEdges">
+        <animate attributeName="opacity" values="0.3;1;0.3" dur="2s" begin="1.4s" repeatCount="indefinite"/>
+      </rect>
+      <text x="774" y="117" text-anchor="middle" fill="#f8fafc" font-size="12" font-weight="700" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', 'Fira Code', Menlo, Monaco, Consolas, monospace">MULTI-AGENT</text>
+      <text x="774" y="133" text-anchor="middle" fill="#22d3ee" font-size="10" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', 'Fira Code', Menlo, Monaco, Consolas, monospace">GRID/SWARM</text>
+    </g>
 </svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 172" width="900" height="172" role="img" aria-label="Pixel terminal profile card">
+  <style>
+    .mono { font-family: ui-monospace, 'SFMono-Regular', 'Cascadia Code', 'Fira Code', Menlo, Monaco, Consolas, monospace; font-size: 13px; }
+    .tiny { font-family: ui-monospace, 'SFMono-Regular', 'Cascadia Code', 'Fira Code', Menlo, Monaco, Consolas, monospace; font-size: 11px; }
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    .cur { animation: blink 1s steps(1, end) infinite; }
+  </style>
+
+  <rect x="0" y="0" width="900" height="172" rx="8" fill="#080e1e"/>
+  <rect x="2" y="2" width="896" height="168" rx="7" fill="none" stroke="#1e293b" stroke-width="2"/>
+
+  <!-- Header bar -->
+  <rect x="12" y="10" width="876" height="22" fill="#0f172a" stroke="#1e293b" stroke-width="1.5" shape-rendering="crispEdges"/>
+  <text x="22" y="25" fill="#38bdf8" class="tiny">zjin73@autonomy-lab:~$ cat profile.yaml</text>
+  <text x="768" y="25" fill="#64748b" class="tiny">UTF-8 · PIXEL-SH</text>
+
+  <!-- YAML Lines -->
+  <text x="24" y="56" class="mono"><tspan fill="#34d399">mission:</tspan>    <tspan fill="#e2e8f0">"Combine models, data, and feedback for reliable autonomy"</tspan></text>
+  <text x="24" y="80" class="mono"><tspan fill="#38bdf8">pillars:</tspan>    <tspan fill="#fbbf24">["System ID &amp; MPC", "Robotics Planning", "Multi-Agent", "Agent + Control"]</tspan></text>
+  <text x="24" y="104" class="mono"><tspan fill="#a78bfa">dynamics:</tspan>   <tspan fill="#cbd5e1">x(k+1) = f(x(k), u(k)) + w(k)   // learning + control in the loop</tspan></text>
+  <text x="24" y="128" class="mono"><tspan fill="#22d3ee">workspace:</tspan>  <tspan fill="#94a3b8">zjin73.github.io · Control-Theory-Slides · Agent-Control-and-Grid</tspan></text>
+  <text x="24" y="152" class="mono"><tspan fill="#34d399">zjin73@lab:~$</tspan> <tspan fill="#e2e8f0">./run_closed_loop.sh --mode=research</tspan></text>
+  <rect x="438" y="140" width="9" height="14" fill="#34d399" class="cur" shape-rendering="crispEdges"/>
+
+  <!-- Right-side animated pixel telemetry meter -->
+  <text x="684" y="124" fill="#64748b" class="tiny">SYNTHESIS LOAD</text>
+  <rect x="684" y="132" width="8" height="12" fill="#34d399" shape-rendering="crispEdges"><animate attributeName="opacity" values="0.2;1;1;0.2" dur="2.6s" begin="0.0s" repeatCount="indefinite"/></rect><rect x="696" y="132" width="8" height="12" fill="#34d399" shape-rendering="crispEdges"><animate attributeName="opacity" values="0.2;1;1;0.2" dur="2.6s" begin="0.14s" repeatCount="indefinite"/></rect><rect x="708" y="132" width="8" height="12" fill="#34d399" shape-rendering="crispEdges"><animate attributeName="opacity" values="0.2;1;1;0.2" dur="2.6s" begin="0.28s" repeatCount="indefinite"/></rect><rect x="720" y="132" width="8" height="12" fill="#34d399" shape-rendering="crispEdges"><animate attributeName="opacity" values="0.2;1;1;0.2" dur="2.6s" begin="0.42s" repeatCount="indefinite"/></rect><rect x="732" y="132" width="8" height="12" fill="#34d399" shape-rendering="crispEdges"><animate attributeName="opacity" values="0.2;1;1;0.2" dur="2.6s" begin="0.56s" repeatCount="indefinite"/></rect><rect x="744" y="132" width="8" height="12" fill="#34d399" shape-rendering="crispEdges"><animate attributeName="opacity" values="0.2;1;1;0.2" dur="2.6s" begin="0.7s" repeatCount="indefinite"/></rect><rect x="756" y="132" width="8" height="12" fill="#34d399" shape-rendering="crispEdges"><animate attributeName="opacity" values="0.2;1;1;0.2" dur="2.6s" begin="0.84s" repeatCount="indefinite"/></rect><rect x="768" y="132" width="8" height="12" fill="#34d399" shape-rendering="crispEdges"><animate attributeName="opacity" values="0.2;1;1;0.2" dur="2.6s" begin="0.98s" repeatCount="indefinite"/></rect><rect x="780" y="132" width="8" height="12" fill="#34d399" shape-rendering="crispEdges"><animate attributeName="opacity" values="0.2;1;1;0.2" dur="2.6s" begin="1.12s" repeatCount="indefinite"/></rect><rect x="792" y="132" width="8" height="12" fill="#34d399" shape-rendering="crispEdges"><animate attributeName="opacity" values="0.2;1;1;0.2" dur="2.6s" begin="1.26s" repeatCount="indefinite"/></rect><rect x="804" y="132" width="8" height="12" fill="#38bdf8" shape-rendering="crispEdges"><animate attributeName="opacity" values="0.2;1;1;0.2" dur="2.6s" begin="1.4s" repeatCount="indefinite"/></rect><rect x="816" y="132" width="8" height="12" fill="#38bdf8" shape-rendering="crispEdges"><animate attributeName="opacity" values="0.2;1;1;0.2" dur="2.6s" begin="1.54s" repeatCount="indefinite"/></rect><rect x="828" y="132" width="8" height="12" fill="#a78bfa" shape-rendering="crispEdges"><animate attributeName="opacity" values="0.2;1;1;0.2" dur="2.6s" begin="1.68s" repeatCount="indefinite"/></rect><rect x="840" y="132" width="8" height="12" fill="#a78bfa" shape-rendering="crispEdges"><animate attributeName="opacity" values="0.2;1;1;0.2" dur="2.6s" begin="1.82s" repeatCount="indefinite"/></rect>
+</svg>
