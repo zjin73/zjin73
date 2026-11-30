@@ -67,6 +67,7 @@ FEATURED-REPOSITORIES:END -->
   -->
   <!-- AUTO-REPOSITORIES:START -->
 <p align="center">
+  <img src="./assets/pixel-divider.svg" width="900" alt="" />
   <a href="https://github.com/zjin73/Motion-Planning"><img src="./assets/repositories/motion-planning.svg" width="405" alt="Motion-Planning" /></a>
   <a href="https://github.com/zjin73/zjin73.github.io"><img src="./assets/repositories/zjin73-github-io.svg" width="405" alt="zjin73.github.io" /></a>
 </p>
