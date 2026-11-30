@@ -20,8 +20,6 @@
   </a>
 </p>
 
-<!-- PIXEL TERMINAL PROFILE CARD -->
-<img src="./assets/pixel-terminal-intro.svg" width="900" alt="Pixel terminal overview of Control, Learning, and Autonomous Systems research" />
 
 </div>
 
