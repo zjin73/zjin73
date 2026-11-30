@@ -91,8 +91,8 @@
 
   <!-- Paragraph 3: Past Work -->
   <text x="170" y="432" fill="#fbbf24" font-size="11.5" font-weight="700" class="mono">[ PAST WORK ]</text>
-  <text x="170" y="452" fill="#cbd5e1" font-size="12.5" class="mono">Previously, I worked on robot motion planning / aircraft design, documenting</text>
-  <text x="170" y="470" fill="#cbd5e1" font-size="12.5" class="mono">key derivations, code experiments, and practical lessons along the way.</text>
+  <text x="170" y="452" fill="#cbd5e1" font-size="12.5" class="mono">Previously, I worked on robot motion planning / aircraft design, documenting key derivations,</text>
+  <text x="170" y="470" fill="#cbd5e1" font-size="12.5" class="mono">code experiments, and practical lessons along the way.</text>
 
   <!-- Internal Pixel Divider -->
   <line x1="170" y1="490" x2="846" y2="490" stroke="#1e293b" stroke-width="1.5" stroke-dasharray="4 4" shape-rendering="crispEdges"/>
