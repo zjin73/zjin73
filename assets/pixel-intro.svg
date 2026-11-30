@@ -100,32 +100,6 @@
   <!-- Clickable Navigation Links -->
   <text x="170" y="514" fill="#34d399" font-size="11.5" font-weight="700" class="mono">[ QUICK JUMPS · CLICK TO OPEN ]</text>
 
-  <!-- Link 1: Research -->
-  <a href="https://github.com/zjin73/Motion-Planning" xlink:href="https://github.com/zjin73/Motion-Planning" target="_blank" rel="noopener noreferrer" class="px-link">
-    <rect class="row-bg" x="170" y="526" width="676" height="30" fill="#0b1326" stroke="#38bdf8" stroke-width="1.2" shape-rendering="crispEdges"/>
-    <rect x="180" y="538" width="6" height="6" fill="#38bdf8" shape-rendering="crispEdges"/>
-    <text class="link-desc mono" x="196" y="545" fill="#e2e8f0" font-size="12">If you want to explore motion planning</text>
-    <rect class="btn-bg" x="706" y="531" width="130" height="20" fill="#0f172a" stroke="#38bdf8" stroke-width="1" shape-rendering="crispEdges"/>
-    <text x="771" y="545" text-anchor="middle" fill="#38bdf8" font-size="11" font-weight="700" class="mono">[ RESEARCH -&gt; ]</text>
-  </a>
-
-  <!-- Link 2: Blogs -->
-  <a href="https://zjin73.github.io/" xlink:href="https://zjin73.github.io/" target="_blank" rel="noopener noreferrer" class="px-link">
-    <rect class="row-bg" x="170" y="566" width="676" height="30" fill="#0b1326" stroke="#34d399" stroke-width="1.2" shape-rendering="crispEdges"/>
-    <rect x="180" y="578" width="6" height="6" fill="#34d399" shape-rendering="crispEdges"/>
-    <text class="link-desc mono" x="196" y="585" fill="#e2e8f0" font-size="12">If you want technical blogs &amp; study notes</text>
-    <rect class="btn-bg" x="706" y="571" width="130" height="20" fill="#0f172a" stroke="#34d399" stroke-width="1" shape-rendering="crispEdges"/>
-    <text x="771" y="585" text-anchor="middle" fill="#34d399" font-size="11" font-weight="700" class="mono">[ BLOGS -&gt; ]</text>
-  </a>
-
-  <!-- Link 3: Teaching / Contact -->
-  <a href="https://henauto.github.io/" xlink:href="https://henauto.github.io/" target="_blank" rel="noopener noreferrer" class="px-link">
-    <rect class="row-bg" x="170" y="606" width="676" height="30" fill="#0b1326" stroke="#fbbf24" stroke-width="1.2" shape-rendering="crispEdges"/>
-    <rect x="180" y="618" width="6" height="6" fill="#fbbf24" shape-rendering="crispEdges"/>
-    <text class="link-desc mono" x="196" y="625" fill="#e2e8f0" font-size="12">If you also want explore intersection of control and agent</text>
-    <rect class="btn-bg" x="706" y="611" width="130" height="20" fill="#0f172a" stroke="#fbbf24" stroke-width="1" shape-rendering="crispEdges"/>
-    <text x="771" y="625" text-anchor="middle" fill="#fbbf24" font-size="11" font-weight="700" class="mono">[ CONTACT -&gt; ]</text>
-  </a>
 
   <!-- Blinking Cursor -->
   <rect x="875" y="18" width="7" height="12" fill="#34d399" class="cursor" shape-rendering="crispEdges"/>
