@@ -8,6 +8,15 @@
     alt="Personal Statement"/>
 </div>
 
+<div align="center">
+  <a href="https://henauto.github.io/">
+    <img src="./assets/hero_pixel_control.svg" width="100%" alt="Agent + Control"/>
+  </a>
+</div>
+
+<div align="center">
+  <img src="./assets/pixel-divider.svg" width="100%" alt=""/>
+</div>
 
 
 ## Selected Repositories
