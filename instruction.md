@@ -145,6 +145,10 @@ Do not edit `assets/repositories/*.svg` directly; the next synchronization will 
 .github/workflows/snake.yml
 ```
 
+原始贡献蛇生成后，会经过 `scripts/compact_snake.py` 处理：尺寸从约 `880 × 192` 压缩为 `880 × 140`，保持横向宽度并减少纵向占用，同时加入低透明度扫描光和缓慢呼吸的像素状态点。系统启用“减少动态效果”时，附加动画会停止。
+
+After generation, `scripts/compact_snake.py` reduces the snake from roughly `880 × 192` to `880 × 140`, preserving width while reducing vertical space. It also adds a subtle scanning highlight and slowly pulsing status pixels. These extra effects stop when reduced motion is enabled.
+
 生成结果发布到 `output` 分支，每天自动更新。需要立即更新时进入：
 
 Generated SVG files are published to the `output` branch and refreshed daily. To update immediately, open:
