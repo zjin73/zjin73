@@ -14,7 +14,7 @@
 
 <div align="center">
   <a href="https://henauto.github.io/">
-    <img src="./assets/hero_pixel_control.svg" width="80%" alt="Agent + Control"/>
+    <img src="./assets/network_light.svg" width="90%" alt="Agent + Control"/>
   </a>
 </div>
 
