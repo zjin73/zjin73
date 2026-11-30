@@ -4,6 +4,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=24&duration=3000&pause=1200&color=000000&center=true&vCenter=true&width=850&height=70&lines=Control+Theory;Applied+Mathematics;Multi-Agent+Systems;Agent+%2B+Control;From+Models+to+Autonomous+Systems" alt="Research Interests"/>
 
 
+
 <div align="left">
 
 <img width="100%" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2500&pause=800&color=000000&center=false&vCenter=false&multiline=true&repeat=true&width=1250&height=180&lines=%2F%2F+Hi%2C+I%27m+hengzi.;+;%2F%2F+I+work+at+the+intersection+of+control+theory%2C+applied+mathematics%2C+and+agent+workflows.;+;%2F%2F+I+enjoy+sharing+knowledge+through+technical+writing+and+teaching+materials." alt="Personal Statement"/>
