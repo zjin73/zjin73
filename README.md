@@ -18,26 +18,15 @@
   </a>
 </div>
 
-> **Statement**
+
+> **Guide**
 >
-> Beyond my research repositories, I maintain two spaces for sharing knowledge, exploring new ideas, and connecting theoretical research with engineering practice.
+> `>> if` you are interested in theory, mathematics, and technical writing, `then` you can visit [**HenTalk ↗**](https://zjin73.github.io/).
 >
-> <kbd>WRITING</kbd>&nbsp;&nbsp;[**HenTalk ↗**](https://zjin73.github.io/) — technical blogs, mathematical derivations, and study notes.
->
-> <kbd>PRACTICE</kbd>&nbsp;&nbsp;[**HenAuto ↗**](https://henauto.github.io/) — the intersection of control theory, AI agents, and industrial automation.
+> `>> if` you are interested in AI agents, control systems, and industrial automation, `then` you can visit [**HenAuto ↗**](https://henauto.github.io/).
 
-
-
-
-<div align="center">
-
-### Think mathematically. Build systematically. Learn continuously.
-
-</div>
 
 <br>
-
-## Contribution Activity
 
 <div align="center">
 
