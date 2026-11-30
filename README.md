@@ -6,12 +6,12 @@
 
 <!-- AUTO-REPOSITORIES:START -->
 <p align="center">
-  <a href="https://github.com/zjin73/Motion-Planning"><img src="./assets/repositories/motion-planning.svg" width="430" alt="Motion-Planning" /></a>
-  <a href="https://github.com/zjin73/zjin73.github.io"><img src="./assets/repositories/zjin73-github-io.svg" width="430" alt="zjin73.github.io" /></a>
+  <a href="https://github.com/zjin73/Motion-Planning"><img src="./assets/repositories/motion-planning.svg" width="405" alt="Motion-Planning" /></a>
+  <a href="https://github.com/zjin73/zjin73.github.io"><img src="./assets/repositories/zjin73-github-io.svg" width="405" alt="zjin73.github.io" /></a>
 </p>
 <p align="center">
-  <a href="https://github.com/zjin73/Control-Theory-Slides"><img src="./assets/repositories/control-theory-slides.svg" width="430" alt="Control-Theory-Slides" /></a>
-  <a href="https://github.com/zjin73/Agent-Control-and-Grid"><img src="./assets/repositories/agent-control-and-grid.svg" width="430" alt="Agent-Control-and-Grid" /></a>
+  <a href="https://github.com/zjin73/Control-Theory-Slides"><img src="./assets/repositories/control-theory-slides.svg" width="405" alt="Control-Theory-Slides" /></a>
+  <a href="https://github.com/zjin73/Agent-Control-and-Grid"><img src="./assets/repositories/agent-control-and-grid.svg" width="405" alt="Agent-Control-and-Grid" /></a>
 </p>
 <!-- AUTO-REPOSITORIES:END -->
 
