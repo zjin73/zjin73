@@ -8,18 +8,46 @@ This repository is the Profile README for `zjin73`. Changes committed to `README
 
 当前可见内容按以下顺序排列：
 
-1. **System View / 系统视图**：`assets/network.svg`。
-2. **Repositories / 仓库卡片**：根据 README 配置自动生成。
-3. **Contributions / 贡献蛇**：每天自动更新。
-4. **Pixel Footer / 像素底栏**：`assets/pixel-footer.svg`。
+1. **Profile Intro / 个人介绍**：`assets/pixel-intro.svg`。
+2. **System View / 系统视图**：`assets/network.svg`。
+3. **Repositories / 仓库卡片**：根据 README 配置自动生成。
+4. **Contributions / 贡献蛇**：每天自动更新。
+5. **Pixel Footer / 像素底栏**：`assets/pixel-footer.svg`。
 
-The visible profile contains the system diagram, generated repository cards, contribution snake, and pixel footer in that order.
+The visible profile contains the pixel introduction, system diagram, generated repository cards, contribution snake, and pixel footer in that order.
 
 `README.md` 内已加入中英双语 HTML 注释。注释不会显示在主页，但编辑源码时可以看到各模块边界和维护规则。
 
 Bilingual HTML comments in `README.md` identify every module and maintenance boundary. They are visible in source only, not on the profile page.
 
-## 2. 选择显示的仓库 / Selecting Repositories
+## 2. 修改顶部介绍 / Editing the Profile Introduction
+
+顶部介绍存放在：
+
+The top introduction is stored in:
+
+```text
+assets/pixel-intro.svg
+```
+
+当前包含四类信息：
+
+It contains four groups of information:
+
+- `HELLO`：显示名称 / display name
+- `FOCUS`：主要兴趣 / primary interests
+- `SCOPE`：研究范围 / working scope
+- `THEMES`：四个主题单元 / four theme cells
+
+修改文字时，直接在 SVG 中搜索对应英文。保持每行简短，避免超出卡片边界。主题较长时，应同步调整 `font-size`，不要依赖自动换行。
+
+Edit the corresponding text directly in the SVG. Keep each line concise so it stays inside the card. For a long theme, adjust `font-size`; SVG text does not wrap automatically.
+
+该模块包含缓慢扫描光和像素光标动画，并支持 `prefers-reduced-motion`。
+
+The module includes a slow scanning highlight and pixel cursor, with `prefers-reduced-motion` support.
+
+## 3. 选择显示的仓库 / Selecting Repositories
 
 仓库配置直接写在 `README.md`：
 
@@ -60,7 +88,7 @@ The following repositories are always excluded:
 
 Invalid, unavailable, or ineligible names are skipped and reported in the Actions log.
 
-## 3. 自动生成区域 / Generated Region
+## 4. 自动生成区域 / Generated Region
 
 不要手工修改以下标记之间的内容：
 
@@ -80,7 +108,7 @@ This block is rebuilt by `scripts/update_repositories.py`. Each pixel card conta
 
 To change card text, edit the repository’s **About → Description** instead of editing a generated SVG.
 
-## 4. 自动更新 / Automatic Updates
+## 5. 自动更新 / Automatic Updates
 
 仓库同步工作流：
 
@@ -100,10 +128,11 @@ GitHub 定时任务不是秒级实时，可能存在调度延迟。
 
 GitHub schedules are not real-time and may start with a delay.
 
-## 5. 像素素材 / Pixel Assets
+## 6. 像素素材 / Pixel Assets
 
 | 文件 / File | 用途 / Purpose |
 |---|---|
+| `assets/pixel-intro.svg` | 顶部个人介绍 / top profile introduction |
 | `assets/network.svg` | 系统闭环图 / closed-loop system diagram |
 | `assets/repositories/*.svg` | 自动生成的仓库卡片 / generated repository cards |
 | `assets/pixel-divider.svg` | 像素分隔线 / pixel divider |
@@ -119,7 +148,7 @@ GitHub 可能缓存 SVG。修改后未立即显示时，可以等待缓存刷新
 
 GitHub may cache SVG files. Wait for the cache to refresh, or rename the file and update its README path when necessary.
 
-## 6. 修改卡片样式 / Editing Card Design
+## 7. 修改卡片样式 / Editing Card Design
 
 卡片模板位于：
 
@@ -137,7 +166,7 @@ It controls card dimensions, colors, typography, borders, description wrapping, 
 
 Do not edit `assets/repositories/*.svg` directly; the next synchronization will overwrite those files.
 
-## 7. 贡献蛇 / Contribution Snake
+## 8. 贡献蛇 / Contribution Snake
 
 配置文件 / Workflow:
 
@@ -159,7 +188,7 @@ Generated SVG files are published to the `output` branch and refreshed daily. To
 
 Do not copy generated snake SVG files into `main`.
 
-## 8. 上传图片 / Uploading Images
+## 9. 上传图片 / Uploading Images
 
 普通图片放入 `assets/`，在 README 中使用相对路径：
 
@@ -173,7 +202,7 @@ Store normal images in `assets/` and use relative paths:
 
 Do not use local absolute paths. Prefer lowercase filenames with hyphens.
 
-## 9. 网页端修改 / Editing on GitHub.com
+## 10. 网页端修改 / Editing on GitHub.com
 
 1. 打开文件并点击铅笔图标。  
    Open the file and click the pencil icon.
