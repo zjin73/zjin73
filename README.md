@@ -1,37 +1,6 @@
 <div align="center">
   <img src="./assets/hero-pixel-control.svg" width="900" alt="Control, learning, and autonomous systems" />
   <img src="./assets/pixel-divider.svg" width="900" alt="" />
-</div>
-
-<div align="center">
-  <img src="./assets/pixel-header-research.svg" width="900" alt="Research directions" />
-</div>
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <code>01_CONTROL_SYSID</code><br/><br/>
-      Learning dynamical models from data and using them in predictive, optimal, and feedback control.
-    </td>
-    <td width="50%" valign="top">
-      <code>02_ROBOT_PLANNING</code><br/><br/>
-      Connecting planning methods with dynamically feasible robot motion and closed-loop execution.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <code>03_MULTI_AGENT_GRID</code><br/><br/>
-      Coordination, distributed decisions, and shared constraints in interconnected systems.
-    </td>
-    <td width="50%" valign="top">
-      <code>04_AGENT_CONTROL</code><br/><br/>
-      AI agents for control design, analysis, and automation workflows.
-    </td>
-  </tr>
-</table>
-
-<div align="center">
-  <img src="./assets/pixel-divider.svg" width="900" alt="" />
   <img src="./assets/pixel-header-repositories.svg" width="900" alt="Repositories" />
 </div>
 
