@@ -17,11 +17,11 @@
 
 <div align="center">
   <img src="./assets/pixel-divider.svg" width="900" alt="" />
-  <img src="./assets/pixel-header-system.svg" width="900" alt="System view" />
+  <!-- <img src="./assets/pixel-header-system.svg" width="900" alt="System view" /> -->
   <br/><br/>
   <img src="./assets/network.svg" width="900" alt="Pixel network illustrating models, decisions, control, and feedback" />
   <img src="./assets/pixel-divider.svg" width="900" alt="" />
-  <img src="./assets/pixel-header-contributions.svg" width="900" alt="Contributions" />
+  <!-- <img src="./assets/pixel-header-contributions.svg" width="900" alt="Contributions" /> -->
   <br/><br/>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zjin73/zjin73/output/github-contribution-grid-snake-dark.svg" />
