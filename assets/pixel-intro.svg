@@ -42,7 +42,7 @@
   <text x="24" y="160" fill="#fbbf24" font-size="14" class="mono">&gt; THEMES</text>
 
   <rect x="152" y="145" width="330" height="32" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5" shape-rendering="crispEdges"/>
-  <text x="166" y="166" fill="#e2e8f0" font-size="12.5" class="mono">01  Modeling & Identification</text>
+  <text x="166" y="166" fill="#e2e8f0" font-size="12.5" class="mono">01  Modeling &amp; Identification</text>
 
   <rect x="500" y="145" width="364" height="32" fill="#0f172a" stroke="#34d399" stroke-width="1.5" shape-rendering="crispEdges"/>
   <text x="514" y="166" fill="#e2e8f0" font-size="12.5" class="mono">02  Multi-Agent Systems</text>
