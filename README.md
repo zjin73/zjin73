@@ -5,30 +5,14 @@
 </div>
 
 <!-- AUTO-REPOSITORIES:START -->
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/zjin73/Motion-Planning"><img src="https://img.shields.io/badge/Motion--Planning-Repository-38bdf8?style=for-the-badge&logo=github&logoColor=08111f&labelColor=e2e8f0" alt="Motion-Planning" /></a><br/><br/>
-      about Robot modelling planing control<br/>
-      <sub><code>UPDATED 2026-11-30</code> · <code>★ 1</code></sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/zjin73/zjin73.github.io"><img src="https://img.shields.io/badge/zjin73.github.io-JavaScript-34d399?style=for-the-badge&logo=github&logoColor=08111f&labelColor=e2e8f0" alt="zjin73.github.io" /></a><br/><br/>
-      <sub><code>UPDATED 2026-11-30</code> · <code>★ 0</code></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/zjin73/Control-Theory-Slides"><img src="https://img.shields.io/badge/Control--Theory--Slides-Repository-a78bfa?style=for-the-badge&logo=github&logoColor=08111f&labelColor=e2e8f0" alt="Control-Theory-Slides" /></a><br/><br/>
-      Slides of Control Theory<br/>
-      <sub><code>UPDATED 2026-11-21</code> · <code>★ 1</code></sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/zjin73/Agent-Control-and-Grid"><img src="https://img.shields.io/badge/Agent--Control--and--Grid-Repository-fbbf24?style=for-the-badge&logo=github&logoColor=08111f&labelColor=e2e8f0" alt="Agent-Control-and-Grid" /></a><br/><br/>
-      <sub><code>UPDATED 2026-11-09</code> · <code>★ 0</code></sub>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/zjin73/Motion-Planning"><img src="./assets/repositories/motion-planning.svg" width="430" alt="Motion-Planning" /></a>
+  <a href="https://github.com/zjin73/zjin73.github.io"><img src="./assets/repositories/zjin73-github-io.svg" width="430" alt="zjin73.github.io" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/zjin73/Control-Theory-Slides"><img src="./assets/repositories/control-theory-slides.svg" width="430" alt="Control-Theory-Slides" /></a>
+  <a href="https://github.com/zjin73/Agent-Control-and-Grid"><img src="./assets/repositories/agent-control-and-grid.svg" width="430" alt="Agent-Control-and-Grid" /></a>
+</p>
 <!-- AUTO-REPOSITORIES:END -->
 
 <div align="center">
