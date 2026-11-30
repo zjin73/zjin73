@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/pixel-divider.svg" width="100%" alt="">
+  <img src="./assets/pixel-divider.svg" width="100%" alt=""/>
 </div>
 
 <div align="left">
