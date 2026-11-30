@@ -16,6 +16,11 @@ README = Path("README.md")
 CARD_DIR = Path("assets/repositories")
 START = "<!-- AUTO-REPOSITORIES:START -->"
 END = "<!-- AUTO-REPOSITORIES:END -->"
+MODE_PATTERN = re.compile(r"<!--\\s*REPOSITORY-MODE:\\s*(AUTO|LATEST_4|FEATURED)\\s*-->", re.I)
+FEATURED_PATTERN = re.compile(
+    r"<!--\\s*FEATURED-REPOSITORIES:START\\s*(.*?)\\s*FEATURED-REPOSITORIES:END\\s*-->",
+    re.I | re.S,
+)
 EXCLUDED = {OWNER.lower()}
 COLORS = ["#38bdf8", "#34d399", "#a78bfa", "#fbbf24", "#22d3ee", "#f472b6"]
 
@@ -39,6 +44,33 @@ def load_repositories() -> list[dict]:
         and not repo["fork"]
         and repo["name"].lower() not in EXCLUDED
     ]
+
+
+def select_repositories(text: str, repositories: list[dict]) -> list[dict]:
+    """Select and order repositories using settings stored in README.md."""
+    mode_match = MODE_PATTERN.search(text)
+    mode = mode_match.group(1).upper() if mode_match else "AUTO"
+
+    if mode == "AUTO":
+        return repositories
+    if mode == "LATEST_4":
+        return repositories[:4]
+
+    featured_match = FEATURED_PATTERN.search(text)
+    if not featured_match:
+        raise RuntimeError("FEATURED mode requires a FEATURED-REPOSITORIES block.")
+
+    names = [
+        line.strip()
+        for line in featured_match.group(1).splitlines()
+        if line.strip() and not line.strip().startswith("#")
+    ]
+    by_name = {repo["name"].lower(): repo for repo in repositories}
+    selected = [by_name[name.lower()] for name in names if name.lower() in by_name]
+    missing = [name for name in names if name.lower() not in by_name]
+    if missing:
+        print("Skipped unavailable repositories: " + ", ".join(missing))
+    return selected
 
 
 def slug(name: str) -> str:
@@ -115,7 +147,7 @@ def main() -> None:
         raise RuntimeError("README repository markers are missing.")
     before, remainder = text.split(START, 1)
     _, after = remainder.split(END, 1)
-    repositories = load_repositories()
+    repositories = select_repositories(text, load_repositories())
     README.write_text(before + render(write_cards(repositories)) + after, encoding="utf-8")
 
 
