@@ -9,11 +9,11 @@
     alt="Personal Statement"/>
 </div>
 
-> **Guide**
->
-> `>> if` you are interested in theory, mathematics, and technical writing, `then` you can visit [**HenTalk ↗**](https://zjin73.github.io/).
->
-> `>> if` you are interested in AI agents, control systems, and industrial automation, `then` you can visit [**HenAuto ↗**](https://henauto.github.io/).
+
+
+ `>> if` you are interested in theory, mathematics, and technical writing, `then` you can visit [**HenTalk ↗**](https://zjin73.github.io/).
+
+ `>> if` you are interested in AI agents, control systems, and industrial automation, `then` you can visit [**HenAuto ↗**](https://henauto.github.io/).
 
 
 
