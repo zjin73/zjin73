@@ -35,20 +35,18 @@
   <img src="./assets/pixel-header-repositories.svg" width="900" alt="Repositories" />
 </div>
 
+<!-- AUTO-REPOSITORIES:START -->
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <code>REPO_01</code><br/><br/>
-      <a href="https://github.com/zjin73/Control-Theory-Slides"><b>Control Theory Slides</b></a><br/>
-      Control-theory slides, reference papers, and learning materials.
-    </td>
-    <td width="50%" valign="top">
-      <code>REPO_02</code><br/><br/>
-      <a href="https://github.com/zjin73/Agent-Control-and-Grid"><b>Agent, Control &amp; Grid</b></a><br/>
-      Notes and developing materials on agents, control, and energy systems.
-    </td>
+    <td width="50%" valign="top"><a href="https://github.com/zjin73/Master-Research"><b>Master-Research</b></a></td>
+    <td width="50%" valign="top"><a href="https://github.com/zjin73/Control-Theory-Slides"><b>Control-Theory-Slides</b></a></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><a href="https://github.com/zjin73/zjin73.github.io"><b>zjin73.github.io</b></a></td>
+    <td width="50%" valign="top"><a href="https://github.com/zjin73/Agent-Control-and-Grid"><b>Agent-Control-and-Grid</b></a></td>
   </tr>
 </table>
+<!-- AUTO-REPOSITORIES:END -->
 
 <div align="center">
   <img src="./assets/pixel-divider.svg" width="900" alt="" />
