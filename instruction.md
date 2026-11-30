@@ -1,26 +1,73 @@
 # GitHub 主页维护说明
 
-## 修改文字和链接
+本仓库 `zjin73/zjin73` 是账号 `zjin73` 的 Profile README。修改根目录 `README.md` 并提交到 `main` 后，内容会自动显示在 [GitHub 账号主页](https://github.com/zjin73)，不需要配置 GitHub Pages。
 
-打开本仓库根目录 README.md，点击铅笔图标编辑，预览后点击 Commit changes，提交到默认分支即可。GitHub 账号主页 https://github.com/zjin73 会自动展示 README，无需 GitHub Pages 构建。
+## README 结构
 
-- 顶部：姓名、研究主题和一句话介绍。
-- Research interests：研究兴趣，不代表已经取得的成果。
-- Notes & projects：项目入口；新增项目按现有 Markdown 链接格式添加。
-- Website & research notes：个人网站链接。
+- 顶部：动态横幅、名称 `hengzi`、研究定位和四个主题徽章。
+- Research directions：研究兴趣与方法方向，不表示已取得的成果。
+- Repositories：当前公开资料库入口。
+- Working view：对各研究方向之间关系的简要说明。
+- Contributions：自动更新的 GitHub 贡献蛇。
 
-## 动态横幅
+## 修改研究方向
 
-assets/network.svg 是本仓库自带的轻量网络示意图，使用 SVG 内的 CSS 动画实现缓慢流动与呼吸效果，无外部图片服务、统计卡片、脚本或自动更新任务。支持 SVG 动画的浏览器中会动态显示；其他查看器可能显示静态图。
-
-系统开启“减少动态效果”时，动画关闭。修改 SVG 中的颜色、节点坐标和 animation 时长可调整效果；需要完全静态时，删除 .flow 和 .halo 的 animation 声明即可。图片更新可能受 GitHub 缓存影响，必要时修改图片文件名并同步 README 中的路径。
-
-## 上传图片
-
-图片放入 assets/，在 README 使用相对路径，例如：
+在 `## Research directions` 下编辑列表。每项建议保持以下格式：
 
 ```markdown
-![图片说明](assets/example.png)
+- **Direction name** — A concise description of the problems or methods.
 ```
 
-保持仓库名为 zjin73，仓库公开，根目录 README.md 非空，才能继续在账号主页展示。本仓库与个人网站 zjin73.github.io 分开维护。
+只写真实的研究兴趣、正在整理的方向或已确认内容，不添加未经确认的成果和身份信息。
+
+## 添加或修改仓库
+
+在 `## Repositories` 的表格中新增一行：
+
+```markdown
+| [Repository name](https://github.com/zjin73/Repository-Name) | A concise description of its contents. |
+```
+
+仓库改名后，要同步修改链接和显示名称。删除仓库时，也应删除对应表格行，避免留下失效入口。
+
+## 修改主题徽章
+
+顶部徽章使用 shields.io 图片链接。徽章文字中的空格用下划线，连字符通常写成 `--`，特殊符号需要 URL 编码。保持 3–5 个主题即可，避免重复罗列关键词。
+
+示例：
+
+```html
+<img src="https://img.shields.io/badge/Topic-Keyword-1f6f8b?style=flat-square" alt="Topic: Keyword" />
+```
+
+## 图片和动态横幅
+
+图片统一放在 `assets/`，README 使用相对路径：
+
+```markdown
+![Description](./assets/example.png)
+```
+
+当前使用的主要文件：
+
+- `assets/hero-pixel-control.svg`：顶部动态横幅。
+- `assets/pixel-divider.svg`：分隔线。
+- `assets/network.svg`：闭环网络示意图。
+
+SVG 修改后可能受 GitHub 缓存影响。若未立即更新，可以稍等，或修改文件名并同步更改 README 路径。动态 SVG 应保留 `prefers-reduced-motion` 规则，以尊重系统的“减少动态效果”设置。
+
+## 贡献蛇
+
+工作流位于 `.github/workflows/snake.yml`，生成结果发布到 `output` 分支。它会在工作流文件首次提交时运行，此后每天自动更新，也可以在仓库的 **Actions → Generate contribution snake → Run workflow** 中手动运行。
+
+README 同时提供浅色和深色版本，浏览器会根据 GitHub 主题选择。若动画暂时空白，先到 Actions 检查首次工作流是否完成；不要把生成的 SVG 手动复制到 `main` 分支。
+
+## 网页端更新步骤
+
+1. 打开需要修改的文件。
+2. 点击右上角铅笔图标。
+3. 编辑后切换到 **Preview** 检查表格、链接和图片。
+4. 点击 **Commit changes**，提交到 `main`。
+5. 打开 [账号主页](https://github.com/zjin73) 检查最终效果。
+
+提交前重点确认：链接可访问、表格竖线完整、HTML 标签成对闭合、图片路径与文件名完全一致。
