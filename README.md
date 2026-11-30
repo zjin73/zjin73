@@ -1,6 +1,3 @@
-<div align="center">
-  <img src="./assets/pixel-divider.svg" width="100%" alt=""/>
-</div>
 
 <div align="left">
   <img width="100%"
@@ -15,9 +12,7 @@
 > `>> if` you are interested in AI agents, control systems, and industrial automation, `then` you can visit [**HenAuto ↗**](https://henauto.github.io/).
 
 
-<div align="center">
-  <img src="./assets/pixel-divider.svg" width="100%" alt=""/>
-</div>
+
 
 <div align="center">
   <a href="https://henauto.github.io/">
@@ -46,4 +41,7 @@
 </div>
 <div align="center">
   <img src="./assets/pixel-footer.svg" width="100%" alt=""/>
+</div>
+<div align="center">
+  <img src="./assets/pixel-divider.svg" width="100%" alt=""/>
 </div>
