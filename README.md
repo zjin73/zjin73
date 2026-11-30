@@ -11,6 +11,21 @@ below; do not manually edit generated sections.
 ===============================================================================
 -->
 
+<!--
+===============================================================================
+MODULE 00 — PROFILE INTRO / 个人介绍
+[ZH] 可见的像素终端式介绍。文字、主题和动画均在 assets/pixel-intro.svg 中。
+     如需改研究主题，请修改该 SVG 中 HELLO、FOCUS、SCOPE、THEMES 对应文字。
+[EN] Visible pixel-terminal introduction. Text, themes, and animation are stored
+     in assets/pixel-intro.svg. Edit the HELLO, FOCUS, SCOPE, and THEMES labels
+     in that SVG when updating the profile.
+===============================================================================
+-->
+<div align="center">
+  <img src="./assets/pixel-intro.svg" width="900" alt="Hi, I’m hengzi. Control theory and applied mathematics." />
+  <img src="./assets/pixel-divider.svg" width="900" alt="" />
+</div>
+
 <!-- <div align="center">
   <img src="./assets/hero-pixel-control.svg" width="900" alt="Control, learning, and autonomous systems" />
   <img src="./assets/pixel-divider.svg" width="900" alt="" />
