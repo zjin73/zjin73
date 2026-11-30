@@ -14,6 +14,14 @@
   <img src="./assets/pixel-divider.svg" width="900" alt="" />
   <!-- <img src="./assets/pixel-header-contributions.svg" width="900" alt="Contributions" /> -->
   <br/><br/>
+<!-- REPOSITORY-MODE: FEATURED -->
+<!-- FEATURED-REPOSITORIES:START
+Motion-Planning
+zjin73.github.io
+Control-Theory-Slides
+Agent-Control-and-Grid
+FEATURED-REPOSITORIES:END -->
+
   <!-- AUTO-REPOSITORIES:START -->
 <p align="center">
   <a href="https://github.com/zjin73/Motion-Planning"><img src="./assets/repositories/motion-planning.svg" width="405" alt="Motion-Planning" /></a>
