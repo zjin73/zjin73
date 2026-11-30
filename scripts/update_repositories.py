@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Update the generated repository module in README.md."""
+"""Update the generated repository module in README.md.\n\nThe block is refreshed hourly by GitHub Actions.\n"""
 
 from __future__ import annotations
 
