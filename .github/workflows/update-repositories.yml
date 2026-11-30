@@ -32,12 +32,12 @@ jobs:
 
       - name: Commit changes
         run: |
-          if git diff --quiet -- README.md; then
+          if git diff --quiet -- README.md assets/repositories; then
             echo "Repository module is already current."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md
+          git add README.md assets/repositories
           git commit -m "Update repository module"
           git push
