@@ -89,9 +89,37 @@ Exploring the intersection of AI agents, control theory, and autonomous industri
 
 <div align="center">
 
-### From mathematical foundations to intelligent autonomous systems.
 
-**MODEL** ─── **LEARNING** ─── **CONTROL** ─── **AUTONOMY**
+<br>
+
+---
+
+## Contribution Activity
+
+<div align="center">
+
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/zjin73/zjin73/output/github-snake-dark.svg"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/zjin73/zjin73/output/github-snake.svg"
+  />
+  <img
+    width="100%"
+    alt="GitHub Contribution Snake"
+    src="https://raw.githubusercontent.com/zjin73/zjin73/output/github-snake.svg"
+  />
+</picture>
+
+<br>
+
+<sub>Every contribution is a step forward.</sub>
+
+</div>
+
 
 </div>
 
