@@ -1,8 +1,8 @@
-<div align="center">
+<!-- <div align="center">
   <img src="./assets/hero-pixel-control.svg" width="900" alt="Control, learning, and autonomous systems" />
   <img src="./assets/pixel-divider.svg" width="900" alt="" />
   <img src="./assets/pixel-header-repositories.svg" width="900" alt="Repositories" />
-</div>
+</div> -->
 
 <!-- AUTO-REPOSITORIES:START -->
 <p align="center">
