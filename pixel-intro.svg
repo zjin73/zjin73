@@ -1,15 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 900 680" width="900" height="680" role="img" aria-label="hengzi profile introduction">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 244" width="900" height="244" role="img" aria-label="hengzi profile introduction">
   <style>
     .mono{font-family:ui-monospace,'SFMono-Regular','Cascadia Code','Fira Code',Menlo,Monaco,Consolas,monospace}
     @keyframes blink{0%,49%{opacity:1}50%,100%{opacity:.15}}
     @keyframes scan{0%{transform:translateX(-90px);opacity:0}12%,88%{opacity:.10}100%{transform:translateX(990px);opacity:0}}
     .cursor{animation:blink 1.1s steps(1,end) infinite}
     .scan{animation:scan 9s linear infinite}
-    .px-link{cursor:pointer;text-decoration:none}
-    .px-link .row-bg{transition:fill .12s steps(2)}
-    .px-link:hover .row-bg{fill:#172540}
-    .px-link:hover .btn-bg{fill:#1e293b}
-    .px-link:hover .link-desc{fill:#f8fafc}
     @media (prefers-reduced-motion:reduce){.cursor{animation:none}.scan{display:none}}
   </style>
   <defs>
@@ -23,9 +18,8 @@
     </pattern>
   </defs>
 
-  <!-- Outer Frame & Title Bar -->
-  <rect width="900" height="680" rx="3" fill="#080e1e"/>
-  <rect x="2" y="2" width="896" height="676" fill="none" stroke="#1e293b" stroke-width="2" shape-rendering="crispEdges"/>
+  <rect width="900" height="244" rx="3" fill="#080e1e"/>
+  <rect x="2" y="2" width="896" height="240" fill="none" stroke="#1e293b" stroke-width="2" shape-rendering="crispEdges"/>
   <rect x="12" y="10" width="876" height="28" fill="#0f172a" stroke="#1e293b" shape-rendering="crispEdges"/>
   <rect x="22" y="20" width="7" height="7" fill="#f87171"/>
   <rect x="35" y="20" width="7" height="7" fill="#fbbf24"/>
@@ -33,23 +27,18 @@
   <text x="68" y="28" fill="#64748b" font-size="11" letter-spacing=".9" class="mono">PROFILE://HENGZI</text>
   <text x="790" y="28" fill="#34d399" font-size="10.5" class="mono">[ ONLINE ]</text>
 
-  <!-- Background Grid & Scanline -->
-  <rect x="12" y="39" width="876" height="629" fill="url(#grid)"/>
-  <rect class="scan" x="-90" y="39" width="90" height="629" fill="url(#scan-g)"/>
+  <rect x="12" y="39" width="876" height="193" fill="url(#grid)"/>
+  <rect class="scan" x="-90" y="39" width="90" height="193" fill="url(#scan-g)"/>
 
-  <!-- 01 HELLO -->
   <text x="24" y="69" fill="#34d399" font-size="14" class="mono">&gt; HELLO</text>
   <text x="152" y="69" fill="#f8fafc" font-size="17" font-weight="800" class="mono">Hi, I’m hengzi.</text>
 
-  <!-- 02 FOCUS -->
   <text x="24" y="99" fill="#38bdf8" font-size="14" class="mono">&gt; FOCUS</text>
   <text x="152" y="99" fill="#e2e8f0" font-size="14" class="mono">Control theory · applied mathematics · agent workflows.</text>
 
-  <!-- 03 SCOPE -->
   <text x="24" y="129" fill="#a78bfa" font-size="14" class="mono">&gt; SCOPE</text>
   <text x="152" y="129" fill="#cbd5e1" font-size="13.5" class="mono">Research work · teaching work · technical blogs.</text>
 
-  <!-- 04 THEMES -->
   <text x="24" y="160" fill="#fbbf24" font-size="14" class="mono">&gt; THEMES</text>
 
   <rect x="152" y="145" width="330" height="32" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5" shape-rendering="crispEdges"/>
@@ -64,69 +53,5 @@
   <rect x="500" y="187" width="364" height="32" fill="#0f172a" stroke="#fbbf24" stroke-width="1.5" shape-rendering="crispEdges"/>
   <text x="514" y="208" fill="#e2e8f0" font-size="12.5" class="mono">04  Control Theory</text>
 
-  <!-- Section Divider -->
-  <line x1="24" y1="238" x2="864" y2="238" stroke="#1e293b" stroke-width="1.5" stroke-dasharray="4 4" shape-rendering="crispEdges"/>
-
-  <!-- 05 STATEMENT -->
-  <text x="24" y="270" fill="#f87171" font-size="14" class="mono">&gt; STATEMENT</text>
-
-  <!-- Statement Pixel Panel -->
-  <rect x="152" y="252" width="712" height="402" fill="#0f172a" stroke="#334155" stroke-width="1.5" shape-rendering="crispEdges"/>
-  <rect x="152" y="252" width="712" height="24" fill="#131c31" stroke="#334155" stroke-width="1" shape-rendering="crispEdges"/>
-  <!-- Pixel corner accent -->
-  <rect x="152" y="252" width="4" height="4" fill="#f87171" shape-rendering="crispEdges"/>
-  <rect x="860" y="252" width="4" height="4" fill="#f87171" shape-rendering="crispEdges"/>
-  <text x="166" y="268" fill="#94a3b8" font-size="11" letter-spacing=".6" class="mono">// STATEMENT.TXT</text>
-  <text x="774" y="268" fill="#f87171" font-size="10" class="mono">[ LONG-FORM ]</text>
-
-  <!-- Paragraph 1: What I do -->
-  <text x="170" y="300" fill="#38bdf8" font-size="11.5" font-weight="700" class="mono">[ WHAT I DO ]</text>
-  <text x="170" y="320" fill="#e2e8f0" font-size="12.5" class="mono">I work at the intersection of control theory, applied mathematics, and</text>
-  <text x="170" y="338" fill="#e2e8f0" font-size="12.5" class="mono">agent workflows — spanning research, teaching, and technical writing.</text>
-
-  <!-- Paragraph 2: Ideas & Direction -->
-  <text x="170" y="366" fill="#a78bfa" font-size="11.5" font-weight="700" class="mono">[ IDEAS &amp; DIRECTION ]</text>
-  <text x="170" y="386" fill="#cbd5e1" font-size="12.5" class="mono">I care about bringing mathematical rigor from system identification and</text>
-  <text x="170" y="404" fill="#cbd5e1" font-size="12.5" class="mono">control into multi-agent systems so they stay verifiable and reliable.</text>
-
-  <!-- Paragraph 3: Past Work -->
-  <text x="170" y="432" fill="#fbbf24" font-size="11.5" font-weight="700" class="mono">[ PAST WORK ]</text>
-  <text x="170" y="452" fill="#cbd5e1" font-size="12.5" class="mono">Previously, I worked on [past projects / papers / courses], documenting</text>
-  <text x="170" y="470" fill="#cbd5e1" font-size="12.5" class="mono">key derivations, code experiments, and practical lessons along the way.</text>
-
-  <!-- Internal Pixel Divider -->
-  <line x1="170" y1="490" x2="846" y2="490" stroke="#1e293b" stroke-width="1.5" stroke-dasharray="4 4" shape-rendering="crispEdges"/>
-
-  <!-- Clickable Navigation Links -->
-  <text x="170" y="514" fill="#34d399" font-size="11.5" font-weight="700" class="mono">[ QUICK JUMPS · CLICK TO OPEN ]</text>
-
-  <!-- Link 1: Research -->
-  <a href="https://example.com/research" xlink:href="https://example.com/research" target="_blank" rel="noopener noreferrer" class="px-link">
-    <rect class="row-bg" x="170" y="526" width="676" height="30" fill="#0b1326" stroke="#38bdf8" stroke-width="1.2" shape-rendering="crispEdges"/>
-    <rect x="180" y="538" width="6" height="6" fill="#38bdf8" shape-rendering="crispEdges"/>
-    <text class="link-desc mono" x="196" y="545" fill="#e2e8f0" font-size="12">If you want to explore my research &amp; papers</text>
-    <rect class="btn-bg" x="706" y="531" width="130" height="20" fill="#0f172a" stroke="#38bdf8" stroke-width="1" shape-rendering="crispEdges"/>
-    <text x="771" y="545" text-anchor="middle" fill="#38bdf8" font-size="11" font-weight="700" class="mono">[ RESEARCH -&gt; ]</text>
-  </a>
-
-  <!-- Link 2: Blogs -->
-  <a href="https://example.com/blog" xlink:href="https://example.com/blog" target="_blank" rel="noopener noreferrer" class="px-link">
-    <rect class="row-bg" x="170" y="566" width="676" height="30" fill="#0b1326" stroke="#34d399" stroke-width="1.2" shape-rendering="crispEdges"/>
-    <rect x="180" y="578" width="6" height="6" fill="#34d399" shape-rendering="crispEdges"/>
-    <text class="link-desc mono" x="196" y="585" fill="#e2e8f0" font-size="12">If you want technical blogs &amp; study notes</text>
-    <rect class="btn-bg" x="706" y="571" width="130" height="20" fill="#0f172a" stroke="#34d399" stroke-width="1" shape-rendering="crispEdges"/>
-    <text x="771" y="585" text-anchor="middle" fill="#34d399" font-size="11" font-weight="700" class="mono">[ BLOGS -&gt; ]</text>
-  </a>
-
-  <!-- Link 3: Teaching / Contact -->
-  <a href="https://example.com/contact" xlink:href="https://example.com/contact" target="_blank" rel="noopener noreferrer" class="px-link">
-    <rect class="row-bg" x="170" y="606" width="676" height="30" fill="#0b1326" stroke="#fbbf24" stroke-width="1.2" shape-rendering="crispEdges"/>
-    <rect x="180" y="618" width="6" height="6" fill="#fbbf24" shape-rendering="crispEdges"/>
-    <text class="link-desc mono" x="196" y="625" fill="#e2e8f0" font-size="12">If you want teaching materials or to connect</text>
-    <rect class="btn-bg" x="706" y="611" width="130" height="20" fill="#0f172a" stroke="#fbbf24" stroke-width="1" shape-rendering="crispEdges"/>
-    <text x="771" y="625" text-anchor="middle" fill="#fbbf24" font-size="11" font-weight="700" class="mono">[ CONTACT -&gt; ]</text>
-  </a>
-
-  <!-- Blinking Cursor -->
   <rect x="875" y="18" width="7" height="12" fill="#34d399" class="cursor" shape-rendering="crispEdges"/>
 </svg>
