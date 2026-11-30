@@ -1,22 +1,29 @@
-# GitHub 主页维护说明
+# GitHub 主页维护说明 / GitHub Profile Maintenance Guide
 
-本仓库 `zjin73/zjin73` 是账号主页的 Profile README。修改根目录 `README.md` 并提交到 `main` 后，会自动显示在 [GitHub 账号主页](https://github.com/zjin73)，不需要配置 GitHub Pages。
+本仓库 `zjin73/zjin73` 是账号主页的 Profile README。修改根目录 `README.md` 并提交到 `main` 后，内容会自动显示在 [GitHub 主页](https://github.com/zjin73)，不需要 GitHub Pages。
 
-## 当前结构
+This repository is the Profile README for `zjin73`. Changes committed to `README.md` on `main` appear automatically on the [GitHub profile](https://github.com/zjin73). GitHub Pages is not required.
 
-主页统一采用像素风，并分为三个模块：
+## 1. 页面结构 / Page Structure
 
-1. Repositories：自动生成的公开仓库像素卡片。
-2. System View：像素闭环网络图。
-3. Contributions：自动更新的贡献蛇。
+当前可见内容按以下顺序排列：
 
-顶部只保留动态像素横幅，不再重复显示名称、副标题、介绍或研究方向。
+1. **System View / 系统视图**：`assets/network.svg`。
+2. **Repositories / 仓库卡片**：根据 README 配置自动生成。
+3. **Contributions / 贡献蛇**：每天自动更新。
+4. **Pixel Footer / 像素底栏**：`assets/pixel-footer.svg`。
 
-## Repositories 自动更新
+The visible profile contains the system diagram, generated repository cards, contribution snake, and pixel footer in that order.
 
-## 在 README.md 中选择显示的仓库
+`README.md` 内已加入中英双语 HTML 注释。注释不会显示在主页，但编辑源码时可以看到各模块边界和维护规则。
 
-仓库选择直接写在 `README.md`，位于自动生成区域之前。当前配置为：
+Bilingual HTML comments in `README.md` identify every module and maintenance boundary. They are visible in source only, not on the profile page.
+
+## 2. 选择显示的仓库 / Selecting Repositories
+
+仓库配置直接写在 `README.md`：
+
+Repository selection is configured directly in `README.md`:
 
 ```markdown
 <!-- REPOSITORY-MODE: FEATURED -->
@@ -28,44 +35,36 @@ Agent-Control-and-Grid
 FEATURED-REPOSITORIES:END -->
 ```
 
-支持三种模式：
+三种模式 / Three modes:
 
-- `AUTO`：显示全部符合条件的公开仓库。
-- `LATEST_4`：只显示最近更新的 4 个仓库。
-- `FEATURED`：只显示名单中的仓库，并严格按照名单顺序排列。
+| 模式 / Mode | 中文说明 | English |
+|---|---|---|
+| `AUTO` | 显示全部符合条件的公开仓库 | Show every eligible public repository |
+| `LATEST_4` | 显示最近更新的 4 个仓库 | Show the four most recently updated repositories |
+| `FEATURED` | 只显示名单中的仓库，并按名单顺序排列 | Show only listed repositories, in the listed order |
 
-手动选择时，将第一行设为：
+使用 `FEATURED` 时，每行填写一个准确的仓库名称。增删或调整行序后提交即可。
 
-```markdown
-<!-- REPOSITORY-MODE: FEATURED -->
-```
+In `FEATURED` mode, enter one exact repository name per line. Add, remove, or reorder lines, then commit the file.
 
-然后在 `FEATURED-REPOSITORIES` 区块中每行填写一个准确的仓库名称。增删或调整行的顺序后提交，自动任务会更新卡片。仓库名称写错、仓库不存在或不符合公开条件时，该项会被跳过。
+以下内容始终不会显示：
 
-不要删除 `REPOSITORY-MODE`、`FEATURED-REPOSITORIES` 或 `AUTO-REPOSITORIES` 标记。
+The following repositories are always excluded:
 
+- Profile 仓库自身 / the profile repository itself: `zjin73/zjin73`
+- 私有仓库 / private repositories
+- Fork
+- 已归档仓库 / archived repositories
 
-仓库卡片由以下文件维护：
+仓库名错误、不存在或不符合条件时会被跳过，并在 Actions 日志中提示。
 
-- `scripts/update_repositories.py`：读取公开仓库并生成像素卡片。
-- `.github/workflows/update-repositories.yml`：每小时执行一次检查。
-- `assets/repositories/`：自动生成的仓库卡片。
-- `README.md` 中的 `AUTO-REPOSITORIES` 区域：自动生成的卡片入口。
+Invalid, unavailable, or ineligible names are skipped and reported in the Actions log.
 
-系统先读取账号 `zjin73` 的公开仓库，再按照 README 中选择的模式筛选。以下仓库始终排除：
+## 3. 自动生成区域 / Generated Region
 
-- Profile 仓库 `zjin73/zjin73` 本身；
-- 私有仓库；
-- Fork；
-- 已归档仓库。
+不要手工修改以下标记之间的内容：
 
-每张卡片自动显示仓库名、Description、主要语言、更新时间和 Star 数。卡片两张一行，点击整张卡片即可进入对应仓库。
-
-GitHub 的定时任务不是秒级实时。正常情况下每小时检查一次；需要立即刷新时，进入：
-
-**Actions → Update repository module → Run workflow**
-
-不要手工修改以下标记之间的内容，否则下一次运行会覆盖：
+Do not manually edit content between these markers:
 
 ```html
 <!-- AUTO-REPOSITORIES:START -->
@@ -73,58 +72,120 @@ GitHub 的定时任务不是秒级实时。正常情况下每小时检查一次�
 <!-- AUTO-REPOSITORIES:END -->
 ```
 
-如需修改仓库卡片文字，应直接修改对应仓库首页右侧的 **About → Description**，然后运行同步任务。
+该区域由 `scripts/update_repositories.py` 自动重建。每张卡片包含仓库名、Description、主要语言、更新时间和 Star 数；桌面端每行两张，窄屏自动换行。
 
-## 像素素材
+This block is rebuilt by `scripts/update_repositories.py`. Each pixel card contains the repository name, description, primary language, update date, and star count. Two cards appear per desktop row and wrap on narrow screens.
 
-主页正在使用：
+需要修改卡片文字时，修改对应仓库的 **About → Description**，不要编辑生成的 SVG。
 
-- `assets/hero-pixel-control.svg`：顶部动态横幅。
-- `assets/pixel-header-repositories.svg`：仓库模块标题。
-- `assets/pixel-header-system.svg`：系统视角标题。
-- `assets/pixel-header-contributions.svg`：贡献记录标题。
-- `assets/repositories/*.svg`：自动生成的仓库像素卡片。
-- `assets/network.svg`：闭环网络图。
-- `assets/pixel-divider.svg`：像素分隔线。
-- `assets/pixel-footer.svg`：底部状态条。
+To change card text, edit the repository’s **About → Description** instead of editing a generated SVG.
 
-模块标题 SVG 只保留编号、标题和状态点。不要在 SVG 中重复加入正文、状态口号或维护说明。
+## 4. 自动更新 / Automatic Updates
 
-动态 SVG 应保留 `prefers-reduced-motion` 规则。SVG 更新可能受 GitHub 缓存影响；若没有立即刷新，可以稍等，或修改文件名并同步修改 README 路径。
+仓库同步工作流：
 
-## 修改仓库卡片样式
+Repository synchronization workflow:
 
-卡片样式在 `scripts/update_repositories.py` 的 `card_svg()` 中统一定义，包括：
+```text
+.github/workflows/update-repositories.yml
+```
 
-- 卡片尺寸与背景；
-- 像素边框；
-- 字体与字号；
-- 模块颜色；
-- Description 换行长度；
-- 更新时间、语言和 Star 的位置。
+它每小时检查一次。需要立即更新时，进入：
 
-修改脚本并提交后，自动任务会重新生成全部卡片。不要直接逐个修改 `assets/repositories/*.svg`，因为下一次同步会覆盖。
+It checks once per hour. To refresh immediately, open:
 
-## 上传其他图片
+**Actions → Update repository module → Run workflow**
 
-普通图片放入 `assets/`，使用相对路径：
+GitHub 定时任务不是秒级实时，可能存在调度延迟。
+
+GitHub schedules are not real-time and may start with a delay.
+
+## 5. 像素素材 / Pixel Assets
+
+| 文件 / File | 用途 / Purpose |
+|---|---|
+| `assets/network.svg` | 系统闭环图 / closed-loop system diagram |
+| `assets/repositories/*.svg` | 自动生成的仓库卡片 / generated repository cards |
+| `assets/pixel-divider.svg` | 像素分隔线 / pixel divider |
+| `assets/pixel-footer.svg` | 底部像素状态条 / footer status strip |
+| `assets/hero-pixel-control.svg` | 备用顶部横幅 / optional hero banner |
+| `assets/pixel-header-*.svg` | 备用模块标题 / optional section headers |
+
+动态 SVG 应保留 `prefers-reduced-motion`，以尊重系统的“减少动态效果”设置。
+
+Animated SVG files should retain `prefers-reduced-motion` support.
+
+GitHub 可能缓存 SVG。修改后未立即显示时，可以等待缓存刷新；必要时修改文件名，并同步修改 README 路径。
+
+GitHub may cache SVG files. Wait for the cache to refresh, or rename the file and update its README path when necessary.
+
+## 6. 修改卡片样式 / Editing Card Design
+
+卡片模板位于：
+
+The card template is located in:
+
+```text
+scripts/update_repositories.py → card_svg()
+```
+
+这里统一控制尺寸、颜色、字体、边框、Description 换行、语言、日期和 Star 的位置。
+
+It controls card dimensions, colors, typography, borders, description wrapping, language, date, and star placement.
+
+不要直接修改 `assets/repositories/*.svg`，下次同步时会被覆盖。
+
+Do not edit `assets/repositories/*.svg` directly; the next synchronization will overwrite those files.
+
+## 7. 贡献蛇 / Contribution Snake
+
+配置文件 / Workflow:
+
+```text
+.github/workflows/snake.yml
+```
+
+生成结果发布到 `output` 分支，每天自动更新。需要立即更新时进入：
+
+Generated SVG files are published to the `output` branch and refreshed daily. To update immediately, open:
+
+**Actions → Generate contribution snake → Run workflow**
+
+不要把贡献蛇 SVG 复制到 `main`。
+
+Do not copy generated snake SVG files into `main`.
+
+## 8. 上传图片 / Uploading Images
+
+普通图片放入 `assets/`，在 README 中使用相对路径：
+
+Store normal images in `assets/` and use relative paths:
 
 ```html
 <img src="./assets/example.png" width="900" alt="Description" />
 ```
 
-不要把本地绝对路径写入 README。文件名建议使用小写英文和连字符。
+不要使用本地绝对路径。文件名建议使用小写英文和连字符。
 
-## 贡献蛇
+Do not use local absolute paths. Prefer lowercase filenames with hyphens.
 
-配置文件为 `.github/workflows/snake.yml`，生成结果发布到 `output` 分支，每天自动更新。也可以在 **Actions → Generate contribution snake → Run workflow** 手动运行。
+## 9. 网页端修改 / Editing on GitHub.com
 
-## 网页端更新步骤
+1. 打开文件并点击铅笔图标。  
+   Open the file and click the pencil icon.
+2. 修改后使用 **Preview** 检查。  
+   Use **Preview** to check the result.
+3. 点击 **Commit changes**，提交到 `main`。  
+   Click **Commit changes** and commit to `main`.
+4. 检查对应 Actions 是否成功。  
+   Confirm the related Action completed successfully.
+5. 打开 [账号主页](https://github.com/zjin73) 检查实际显示。  
+   Open the [profile](https://github.com/zjin73) and verify the rendered result.
 
-1. 打开需要修改的文件并点击铅笔图标。
-2. 编辑后使用 **Preview** 检查图片和链接。
-3. 点击 **Commit changes**，提交到 `main`。
-4. 打开 [账号主页](https://github.com/zjin73) 检查实际显示。
-5. 涉及自动仓库模块时，检查 Actions 是否运行成功。
+提交前确认仓库名准确、模式有效、链接可访问、SVG 路径正确，并保留以下标记：
 
-提交前确认：仓库名准确、选择模式有效、链接可访问、SVG 路径正确，以及三个自动配置标记均未删除。
+Before committing, verify repository names, mode, links, and SVG paths, and keep these markers intact:
+
+- `REPOSITORY-MODE`
+- `FEATURED-REPOSITORIES:START / END`
+- `AUTO-REPOSITORIES:START / END`
