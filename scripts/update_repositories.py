@@ -102,7 +102,7 @@ def render(cards: list[tuple[dict, str]]) -> str:
         for repo, filename in cards[row_start : row_start + 2]:
             items.append(
                 f'  <a href="{repo["html_url"]}"><img src="./assets/repositories/{filename}" '
-                f'width="430" alt="{html.escape(repo["name"])}" /></a>'
+                f'width="405" alt="{html.escape(repo["name"])}" /></a>'
             )
         rows.append('<p align="center">\n' + "\n".join(items) + "\n</p>")
     body = "\n".join(rows) if rows else "<p>No public repositories to display.</p>"
