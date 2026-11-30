@@ -67,7 +67,7 @@ FEATURED-REPOSITORIES:END -->
   -->
   <!-- AUTO-REPOSITORIES:START -->
 <p align="center">
-  <img src="./assets/pixel-divider.svg" width="900" alt="" />
+  
   <a href="https://github.com/zjin73/Motion-Planning"><img src="./assets/repositories/motion-planning.svg" width="405" alt="Motion-Planning" /></a>
   <a href="https://github.com/zjin73/zjin73.github.io"><img src="./assets/repositories/zjin73-github-io.svg" width="405" alt="zjin73.github.io" /></a>
 </p>
@@ -93,6 +93,7 @@ FEATURED-REPOSITORIES:END -->
   ============================================================================
   -->
   <picture>
+    <img src="./assets/pixel-divider.svg" width="900" alt="" />
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zjin73/zjin73/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zjin73/zjin73/output/github-contribution-grid-snake.svg" />
     <img src="https://raw.githubusercontent.com/zjin73/zjin73/output/github-contribution-grid-snake.svg" alt="Animated GitHub contribution snake" />
