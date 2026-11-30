@@ -39,20 +39,7 @@
 Beyond my research repositories, I maintain several spaces for sharing knowledge, exploring new ideas, and connecting theoretical research with engineering practice.
 
 <table width="100%">
-<tr>
-<td width="78%">
 
-◇ If you want to explore **robot motion planning, mathematical foundations, and algorithms**.
-
-</td>
-<td width="22%" align="center">
-
-<a href="https://github.com/zjin73/Motion-Planning">
-<img width="145" src="https://img.shields.io/badge/Research-%E2%86%92-879EAF?style=flat&labelColor=879EAF" alt="Research"/>
-</a>
-
-</td>
-</tr>
 
 <tr>
 <td width="78%">
