@@ -1,19 +1,18 @@
 
-## Statement
-
 <div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=24&duration=3000&pause=1200&color=000000&center=true&vCenter=true&width=850&height=70&lines=Control+Theory;Applied+Mathematics;Multi-Agent+Systems;Agent+%2B+Control;From+Models+to+Autonomous+Systems" alt="Research Interests"/>
 
 </div>
 
-- Hi, I’m hengzi.
-  
-- I work at the intersection of **control theory**, **applied mathematics**, and **agent workflows**.
+<div align="left">
 
-- I enjoy sharing knowledge through **technical writing and teaching materials**.
+<img width="100%" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=3000&pause=1000&color=000000&center=false&vCenter=false&multiline=true&repeat=true&width=1150&height=125&lines=%E2%80%A2+Hi%2C+I%27m+hengzi.;%E2%80%A2+I+work+at+the+intersection+of+control+theory%2C+applied+mathematics%2C+and+agent+workflows.;%E2%80%A2+I+enjoy+sharing+knowledge+through+technical+writing+and+teaching+materials." alt="Personal Statement"/>
+
+</div>
 
 <br>
+
 
 ## Selected Repositories
 
