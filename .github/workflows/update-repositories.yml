@@ -32,7 +32,7 @@ jobs:
 
       - name: Commit changes
         run: |
-          if git diff --quiet -- README.md assets/repositories; then
+          if [ -z "$(git status --porcelain -- README.md assets/repositories)" ]; then
             echo "Repository module is already current."
             exit 0
           fi
