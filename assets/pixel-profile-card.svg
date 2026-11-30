@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 154" width="900" height="154" role="img" aria-label="hengzi profile terminal">
+  <style>
+    .mono{font-family:ui-monospace,'SFMono-Regular','Cascadia Code','Fira Code',Menlo,Monaco,Consolas,monospace}
+    @keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+    .cursor{animation:blink 1s steps(1,end) infinite}
+    @media (prefers-reduced-motion:reduce){.cursor{animation:none}}
+  </style>
+  <rect width="900" height="154" rx="3" fill="#080e1e"/>
+  <rect x="2" y="2" width="896" height="150" fill="none" stroke="#1e293b" stroke-width="2" shape-rendering="crispEdges"/>
+  <rect x="12" y="10" width="876" height="25" fill="#0f172a" stroke="#1e293b" shape-rendering="crispEdges"/>
+  <rect x="22" y="19" width="7" height="7" fill="#f87171"/><rect x="35" y="19" width="7" height="7" fill="#fbbf24"/><rect x="48" y="19" width="7" height="7" fill="#34d399"/>
+  <text x="450" y="27" text-anchor="middle" fill="#64748b" font-size="11" class="mono">zjin73@github: ~/profile</text>
+  <text x="24" y="61" fill="#34d399" font-size="14" class="mono">$ whoami</text>
+  <text x="135" y="61" fill="#f8fafc" font-size="21" font-weight="800" letter-spacing="1.5" class="mono">hengzi</text>
+  <text x="24" y="89" fill="#38bdf8" font-size="14" class="mono">$ focus</text>
+  <text x="135" y="89" fill="#e2e8f0" font-size="14" class="mono">Control · Learning · Autonomous Systems</text>
+  <text x="24" y="117" fill="#a78bfa" font-size="14" class="mono">$ mission</text>
+  <text x="135" y="117" fill="#cbd5e1" font-size="13.5" class="mono">Models + data + feedback for capable and reliable autonomy.</text>
+  <text x="24" y="140" fill="#34d399" font-size="13" class="mono">zjin73@github:~$</text>
+  <rect x="166" y="128" width="8" height="14" fill="#34d399" class="cursor" shape-rendering="crispEdges"/>
+</svg>
