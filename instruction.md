@@ -4,92 +4,96 @@
 
 ## 当前结构
 
-主页统一采用像素风，并按以下模块排列：
+主页统一采用像素风，并分为三个模块：
 
-1. 顶部动态横幅。
-2. Research Directions：四个研究方向。
-3. Repositories：公开资料仓库入口。
-4. System View：像素闭环网络图。
-5. Contributions：自动更新的贡献蛇。
-6. 底部像素状态条。
+1. Repositories：自动生成的公开仓库像素卡片。
+2. System View：像素闭环网络图。
+3. Contributions：自动更新的贡献蛇。
 
-普通文字负责内容，SVG 只负责模块标题和视觉表达。这样后续更新研究方向或仓库时，不需要修改 SVG。
+顶部只保留动态像素横幅，不再重复显示名称、副标题、介绍或研究方向。
 
-## 修改研究方向
+## Repositories 自动更新
 
-在 `README.md` 的第一个表格中修改。每个方向使用：
+仓库卡片由以下文件维护：
+
+- `scripts/update_repositories.py`：读取公开仓库并生成像素卡片。
+- `.github/workflows/update-repositories.yml`：每小时执行一次检查。
+- `assets/repositories/`：自动生成的仓库卡片。
+- `README.md` 中的 `AUTO-REPOSITORIES` 区域：自动生成的卡片入口。
+
+系统自动读取账号 `zjin73` 的公开仓库，并排除：
+
+- Profile 仓库 `zjin73/zjin73` 本身；
+- 私有仓库；
+- Fork；
+- 已归档仓库。
+
+每张卡片自动显示仓库名、Description、主要语言、更新时间和 Star 数。卡片两张一行，点击整张卡片即可进入对应仓库。
+
+GitHub 的定时任务不是秒级实时。正常情况下每小时检查一次；需要立即刷新时，进入：
+
+**Actions → Update repository module → Run workflow**
+
+不要手工修改以下标记之间的内容，否则下一次运行会覆盖：
 
 ```html
-<td width="50%" valign="top">
-  <code>05_SHORT_LABEL</code><br/><br/>
-  A concise description of the research direction.
-</td>
+<!-- AUTO-REPOSITORIES:START -->
+...
+<!-- AUTO-REPOSITORIES:END -->
 ```
 
-目前是两行两列。新增方向时复制完整的 `<td>...</td>`；每个 `<tr>...</tr>` 最多放两个，以保持主页宽度协调。
+如需修改仓库卡片文字，应直接修改对应仓库首页右侧的 **About → Description**，然后运行同步任务。
 
-## 添加或修改仓库
-
-在 Repositories 表格中复制一个仓库单元：
-
-```html
-<td width="50%" valign="top">
-  <code>REPO_03</code><br/><br/>
-  <a href="https://github.com/zjin73/Repository-Name"><b>Repository Name</b></a><br/>
-  A concise description of its contents.
-</td>
-```
-
-仓库改名或删除后，必须同步修改主页链接，避免失效入口。每行建议最多展示两个仓库。
-
-## 像素模块素材
+## 像素素材
 
 主页正在使用：
 
 - `assets/hero-pixel-control.svg`：顶部动态横幅。
-- `assets/pixel-header-research.svg`：研究方向标题。
-- `assets/pixel-header-repositories.svg`：仓库标题。
+- `assets/pixel-header-repositories.svg`：仓库模块标题。
 - `assets/pixel-header-system.svg`：系统视角标题。
 - `assets/pixel-header-contributions.svg`：贡献记录标题。
+- `assets/repositories/*.svg`：自动生成的仓库像素卡片。
 - `assets/network.svg`：闭环网络图。
 - `assets/pixel-divider.svg`：像素分隔线。
 - `assets/pixel-footer.svg`：底部状态条。
 
-模块标题 SVG 只保留编号、标题和状态点，不在其中写正文或重复解释。需要新增模块时，可以复制现有 header SVG，修改编号、标题、主题色和文件名，再在 README 中插入：
+模块标题 SVG 只保留编号、标题和状态点。不要在 SVG 中重复加入正文、状态口号或维护说明。
 
-```html
-<img src="./assets/pixel-header-new-module.svg" width="900" alt="New module" />
-```
+动态 SVG 应保留 `prefers-reduced-motion` 规则。SVG 更新可能受 GitHub 缓存影响；若没有立即刷新，可以稍等，或修改文件名并同步修改 README 路径。
 
-动态 SVG 应保留 `prefers-reduced-motion` 规则。SVG 更新可能受 GitHub 缓存影响；若长时间未刷新，可修改文件名并同步修改 README 路径。
+## 修改仓库卡片样式
 
-## 上传图片
+卡片样式在 `scripts/update_repositories.py` 的 `card_svg()` 中统一定义，包括：
 
-图片放入 `assets/`，使用相对路径：
+- 卡片尺寸与背景；
+- 像素边框；
+- 字体与字号；
+- 模块颜色；
+- Description 换行长度；
+- 更新时间、语言和 Star 的位置。
 
-```markdown
-![Description](./assets/example.png)
-```
+修改脚本并提交后，自动任务会重新生成全部卡片。不要直接逐个修改 `assets/repositories/*.svg`，因为下一次同步会覆盖。
 
-或：
+## 上传其他图片
+
+普通图片放入 `assets/`，使用相对路径：
 
 ```html
 <img src="./assets/example.png" width="900" alt="Description" />
 ```
 
-不要把本地绝对路径写入 README。图片文件名建议使用小写英文和连字符。
+不要把本地绝对路径写入 README。文件名建议使用小写英文和连字符。
 
 ## 贡献蛇
 
 配置文件为 `.github/workflows/snake.yml`，生成结果发布到 `output` 分支，每天自动更新。也可以在 **Actions → Generate contribution snake → Run workflow** 手动运行。
 
-README 同时引用浅色和深色版本。动画空白时先检查 Actions 是否成功，不要把自动生成的 SVG 手动复制到 `main`。
-
 ## 网页端更新步骤
 
 1. 打开需要修改的文件并点击铅笔图标。
-2. 编辑后使用 **Preview** 检查表格、链接和图片。
+2. 编辑后使用 **Preview** 检查图片和链接。
 3. 点击 **Commit changes**，提交到 `main`。
 4. 打开 [账号主页](https://github.com/zjin73) 检查实际显示。
+5. 涉及自动仓库模块时，检查 Actions 是否运行成功。
 
-提交前确认：链接有效、表格标签成对闭合、SVG 路径正确、模块编号连续、没有重复介绍或无效说明。
+提交前确认：链接有效、SVG 路径正确、模块编号连续、自动生成区域标记没有被删除。
