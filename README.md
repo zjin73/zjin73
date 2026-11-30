@@ -9,76 +9,23 @@
 </div>
 
 <div align="center">
-  <a href="https://henauto.github.io/">
-    <img src="./assets/hero_pixel_control.svg" width="100%" alt="Agent + Control"/>
-  </a>
-</div>
-
-<div align="center">
   <img src="./assets/pixel-divider.svg" width="100%" alt=""/>
 </div>
 
-
-## Selected Repositories
-
-<p align="center">
-  <a href="https://github.com/zjin73/Motion-Planning">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=zjin73&repo=Motion-Planning&theme=default&hide_border=false&border_radius=8&title_color=2563EB&text_color=475569&icon_color=2563EB&bg_color=FFFFFF" alt="Motion Planning"/>
+<div align="center">
+  <a href="https://henauto.github.io/">
+    <img src="./assets/hero_pixel_control.svg" width="80%" alt="Agent + Control"/>
   </a>
-  <a href="https://github.com/zjin73/zjin73.github.io">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=zjin73&repo=zjin73.github.io&theme=default&hide_border=false&border_radius=8&title_color=2563EB&text_color=475569&icon_color=2563EB&bg_color=FFFFFF" alt="HenTalk"/>
-  </a>
-</p>
-
-<br>
-
-## Beyond Repositories
-
-Beyond my research repositories, I maintain several spaces for sharing knowledge, exploring new ideas, and connecting theoretical research with engineering practice.
-
-<table width="100%">
+</div>
 
 
-<tr>
-<td width="78%">
 
-◇ If you want to read my **technical blogs, mathematical derivations, and study notes**.
 
-</td>
-<td width="22%" align="center">
 
-<a href="https://zjin73.github.io/">
-<img width="145" src="https://img.shields.io/badge/HenTalk-%E2%86%92-8FA58A?style=flat&labelColor=8FA58A" alt="HenTalk"/>
-</a>
-
-</td>
-</tr>
-
-<tr>
-<td width="78%">
-
-◇ If you want to explore the **intersection of control theory, AI agents, and industrial automation**.
-
-</td>
-<td width="22%" align="center">
-
-<a href="https://henauto.github.io/">
-<img width="145" src="https://img.shields.io/badge/HenAuto-%E2%86%92-B7A184?style=flat&labelColor=B7A184" alt="HenAuto"/>
-</a>
-
-</td>
-</tr>
-</table>
-
-<br>
-
----
 
 <div align="center">
 
 ### Think mathematically. Build systematically. Learn continuously.
-
-<sub>CONTROL THEORY · APPLIED MATHEMATICS · AUTONOMOUS SYSTEMS</sub>
 
 </div>
 
@@ -100,4 +47,7 @@ Beyond my research repositories, I maintain several spaces for sharing knowledge
 
 <sub>Every contribution is a step forward.</sub>
 
+</div>
+<div align="center">
+  <img src="./assets/pixel-footer.svg" width="100%" alt=""/>
 </div>
