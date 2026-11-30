@@ -18,7 +18,13 @@
   </a>
 </div>
 
-
+> **Statement**
+>
+> Beyond my research repositories, I maintain two spaces for sharing knowledge, exploring new ideas, and connecting theoretical research with engineering practice.
+>
+> <kbd>WRITING</kbd>&nbsp;&nbsp;[**HenTalk ↗**](https://zjin73.github.io/) — technical blogs, mathematical derivations, and study notes.
+>
+> <kbd>PRACTICE</kbd>&nbsp;&nbsp;[**HenAuto ↗**](https://henauto.github.io/) — the intersection of control theory, AI agents, and industrial automation.
 
 
 
