@@ -14,6 +14,37 @@
 
 ## Repositories 自动更新
 
+## 在 README.md 中选择显示的仓库
+
+仓库选择直接写在 `README.md`，位于自动生成区域之前。当前配置为：
+
+```markdown
+<!-- REPOSITORY-MODE: FEATURED -->
+<!-- FEATURED-REPOSITORIES:START
+Motion-Planning
+zjin73.github.io
+Control-Theory-Slides
+Agent-Control-and-Grid
+FEATURED-REPOSITORIES:END -->
+```
+
+支持三种模式：
+
+- `AUTO`：显示全部符合条件的公开仓库。
+- `LATEST_4`：只显示最近更新的 4 个仓库。
+- `FEATURED`：只显示名单中的仓库，并严格按照名单顺序排列。
+
+手动选择时，将第一行设为：
+
+```markdown
+<!-- REPOSITORY-MODE: FEATURED -->
+```
+
+然后在 `FEATURED-REPOSITORIES` 区块中每行填写一个准确的仓库名称。增删或调整行的顺序后提交，自动任务会更新卡片。仓库名称写错、仓库不存在或不符合公开条件时，该项会被跳过。
+
+不要删除 `REPOSITORY-MODE`、`FEATURED-REPOSITORIES` 或 `AUTO-REPOSITORIES` 标记。
+
+
 仓库卡片由以下文件维护：
 
 - `scripts/update_repositories.py`：读取公开仓库并生成像素卡片。
@@ -21,7 +52,7 @@
 - `assets/repositories/`：自动生成的仓库卡片。
 - `README.md` 中的 `AUTO-REPOSITORIES` 区域：自动生成的卡片入口。
 
-系统自动读取账号 `zjin73` 的公开仓库，并排除：
+系统先读取账号 `zjin73` 的公开仓库，再按照 README 中选择的模式筛选。以下仓库始终排除：
 
 - Profile 仓库 `zjin73/zjin73` 本身；
 - 私有仓库；
@@ -96,4 +127,4 @@ GitHub 的定时任务不是秒级实时。正常情况下每小时检查一次�
 4. 打开 [账号主页](https://github.com/zjin73) 检查实际显示。
 5. 涉及自动仓库模块时，检查 Actions 是否运行成功。
 
-提交前确认：链接有效、SVG 路径正确、模块编号连续、自动生成区域标记没有被删除。
+提交前确认：仓库名准确、选择模式有效、链接可访问、SVG 路径正确，以及三个自动配置标记均未删除。
