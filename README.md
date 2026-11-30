@@ -27,53 +27,6 @@
 
 <br/>
 
-> **Control · Learning · Autonomous Systems**  
-> I explore how models, data, and feedback can work together to make autonomous systems more capable and reliable.
-
-<div align="center">
-  <img src="./assets/network.svg" width="900" alt="A gently animated network illustrating connected systems and feedback." />
-</div>
-
-<div align="center">
-  <img src="./assets/pixel-divider.svg" width="900" alt="Animated pixel signal divider" />
-</div>
-
-## 👾 Research Interests
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <b><code>[01]</code> System identification &amp; control</b><br/><br/>
-      Learning dynamics and designing model predictive controllers.<br/><br/>
-      <img src="https://img.shields.io/badge/SysID-0f172a?style=flat-square&color=0f2942&logoColor=38bdf8" alt="SysID" />
-      <img src="https://img.shields.io/badge/MPC-0f172a?style=flat-square&color=0f2942" alt="MPC" />
-      <img src="https://img.shields.io/badge/Closed--Loop-0f172a?style=flat-square&color=0f2942" alt="Closed-Loop" />
-    </td>
-    <td width="50%" valign="top">
-      <b><code>[02]</code> Robotics &amp; motion planning</b><br/><br/>
-      Connecting generative models with feasible robot motion.<br/><br/>
-      <img src="https://img.shields.io/badge/Generative_Models-0f172a?style=flat-square&color=1e1b4b" alt="Generative Models" />
-      <img src="https://img.shields.io/badge/Motion_Planning-0f172a?style=flat-square&color=1e1b4b" alt="Motion Planning" />
-      <img src="https://img.shields.io/badge/Feasibility-0f172a?style=flat-square&color=1e1b4b" alt="Feasibility" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <b><code>[03]</code> Multi-agent systems</b><br/><br/>
-      Coordination and decision-making under uncertainty.<br/><br/>
-      <img src="https://img.shields.io/badge/Coordination-0f172a?style=flat-square&color=064e3b" alt="Coordination" />
-      <img src="https://img.shields.io/badge/Uncertainty-0f172a?style=flat-square&color=064e3b" alt="Uncertainty" />
-      <img src="https://img.shields.io/badge/Distributed_Control-0f172a?style=flat-square&color=064e3b" alt="Distributed Control" />
-    </td>
-    <td width="50%" valign="top">
-      <b><code>[04]</code> Agent + Control</b><br/><br/>
-      Exploring AI agents for control and automation.<br/><br/>
-      <img src="https://img.shields.io/badge/AI_Agents-0f172a?style=flat-square&color=451a03" alt="AI Agents" />
-      <img src="https://img.shields.io/badge/Automation-0f172a?style=flat-square&color=451a03" alt="Automation" />
-      <img src="https://img.shields.io/badge/Energy_%26_Grid-0f172a?style=flat-square&color=451a03" alt="Energy & Grid" />
-    </td>
-  </tr>
-</table>
 
 <div align="center">
   <img src="./assets/pixel-divider.svg" width="900" alt="Animated pixel signal divider" />
