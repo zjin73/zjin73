@@ -9,7 +9,7 @@
 
 - Hi, I’m hengzi.
   
-- I work at the intersection of **control theory**, **applied mathematics**, and **agent workflows** — spanning research, teaching, and technical writing.
+- I work at the intersection of **control theory**, **applied mathematics**, and **agent workflows**.
 
 - I enjoy sharing knowledge through **technical writing and teaching materials**.
 
