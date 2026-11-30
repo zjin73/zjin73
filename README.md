@@ -23,7 +23,6 @@ MODULE 00 — PROFILE INTRO / 个人介绍
 -->
 <div align="center">
   <img src="./assets/pixel-intro.svg" width="900" alt="Hi, I’m hengzi. Control theory and applied mathematics." />
-  <img src="./assets/pixel-divider.svg" width="900" alt="" />
 </div>
 
 <!-- <div align="center">
