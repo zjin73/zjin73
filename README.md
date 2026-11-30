@@ -8,6 +8,13 @@
     alt="Personal Statement"/>
 </div>
 
+> **Guide**
+>
+> `>> if` you are interested in theory, mathematics, and technical writing, `then` you can visit [**HenTalk ↗**](https://zjin73.github.io/).
+>
+> `>> if` you are interested in AI agents, control systems, and industrial automation, `then` you can visit [**HenAuto ↗**](https://henauto.github.io/).
+
+
 <div align="center">
   <img src="./assets/pixel-divider.svg" width="100%" alt=""/>
 </div>
@@ -18,12 +25,6 @@
   </a>
 </div>
 
-
-> **Guide**
->
-> `>> if` you are interested in theory, mathematics, and technical writing, `then` you can visit [**HenTalk ↗**](https://zjin73.github.io/).
->
-> `>> if` you are interested in AI agents, control systems, and industrial automation, `then` you can visit [**HenAuto ↗**](https://henauto.github.io/).
 
 
 <br>
