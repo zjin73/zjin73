@@ -28,9 +28,10 @@
 <sub>Every contribution is a step forward.</sub>
 
 </div>
+
 <div align="center">
-  <img src="./assets/pixel-footer.svg" width="100%" alt=""/>
-</div>
-<div align="center">
-  <img src="./assets/pixel-divider.svg" width="100%" alt=""/>
+  <a href="https://github.com/zjin73?tab=repositories">
+    <img src="./assets/pixel-footer.svg" width="100%" alt=""/>
+    <img src="./assets/pixel-divider.svg" width="100%" alt=""/>
+  </a>  
 </div>
