@@ -14,7 +14,7 @@
 
  `>> if` you are interested in AI agents for and industrial automation, `then` you can visit [**HenAuto ↗**](https://henauto.github.io/).
 
-<div align="left">
+<div align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)"
     srcset="https://raw.githubusercontent.com/zjin73/zjin73/output/github-snake-dark.svg"/>
