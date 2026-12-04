@@ -7,27 +7,6 @@
   </a>
 </div>
 
-### 👋 Hey, I'm hengzi!
-
-🎯 Exploring @ Science & Technology  
-🧠 Thinking @ Mathematics & Intelligence  
-💻 Building @ Ideas & Open Source  
-🤖 Experimenting @ AI & Automation  
-✍️ Writing @ Thoughts & Discoveries  
-🌱 Learning @ Everywhere  
-☕ Powered by @ Coffee & Curiosity  
-
----
-
-`>> if` curious, `then` explore. 🔍
-
-`>> if` inspired, `then` create. ⚡
-
-`>> if` failed, `then` try again. 🔄
-
----
-
-✨ *Stay curious. Keep building.*
 
 <div align="center">
 <picture>
