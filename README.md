@@ -7,7 +7,6 @@
   </a>
 </div>
 
-
 ### 🚀 Open Source Projects
 
 - 📚 [**Control Theory Slides**](https://github.com/zjin73/Control-Theory-Slides) ![GitHub stars](https://img.shields.io/github/stars/zjin73/Control-Theory-Slides?style=social) — Open-source lecture slides on control theory.
