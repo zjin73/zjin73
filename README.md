@@ -8,17 +8,18 @@
 </div>
 ### 🚀 Open Source Projects
 
-- 🤖 [**Motion Planning**](https://github.com/zjin73/Motion-Planning) ![GitHub stars](https://img.shields.io/github/stars/zjin73/Motion-Planning?style=social)
+- 📚 [**Control Theory Slides**](https://github.com/zjin73/Control-Theory-Slides) ![GitHub stars](https://img.shields.io/github/stars/zjin73/Control-Theory-Slides?style=social) — Open-source lecture slides on control theory.
 
-- 📚 [**Control Theory Slides**](https://github.com/zjin73/Control-Theory-Slides) ![GitHub stars](https://img.shields.io/github/stars/zjin73/Control-Theory-Slides?style=social)
+- ⚡ [**Agent Control and Grid**](https://github.com/zjin73/Agent-Control-and-Grid) ![GitHub stars](https://img.shields.io/github/stars/zjin73/Agent-Control-and-Grid?style=social) — Exploring AI agents for control and power systems.
 
-- ⚡ [**Agent Control and Grid**](https://github.com/zjin73/Agent-Control-and-Grid) ![GitHub stars](https://img.shields.io/github/stars/zjin73/Agent-Control-and-Grid?style=social)
+- 🔮 [**Liuyao Skill**](https://github.com/zjin73/liuyao-skill) ![GitHub stars](https://img.shields.io/github/stars/zjin73/liuyao-skill?style=social) — An AI skill inspired by ancient Chinese wisdom.
 
-- 🔮 [**Liuyao Skill**](https://github.com/zjin73/liuyao-skill) ![GitHub stars](https://img.shields.io/github/stars/zjin73/liuyao-skill?style=social)
+- 🫧 [**Liquid Glass Academic Template**](https://github.com/zjin73/LiquidGlass-Academic-Template) ![GitHub stars](https://img.shields.io/github/stars/zjin73/LiquidGlass-Academic-Template?style=social) — An academic website template inspired by Liquid Glass design.
 
-- 🫧 [**Liquid Glass Academic Template**](https://github.com/zjin73/LiquidGlass-Academic-Template) ![GitHub stars](https://img.shields.io/github/stars/zjin73/LiquidGlass-Academic-Template?style=social)
+- 👾 [**Pixel Style Personal Web**](https://github.com/zjin73/Pixel-Style-Personal-web) ![GitHub stars](https://img.shields.io/github/stars/zjin73/Pixel-Style-Personal-web?style=social) — A retro pixel-style personal website template.
 
-- 👾 [**Pixel Style Personal Web**](https://github.com/zjin73/Pixel-Style-Personal-web) ![GitHub stars](https://img.shields.io/github/stars/zjin73/Pixel-Style-Personal-web?style=social)
+- 🤖 [**Motion Planning**](https://github.com/zjin73/Motion-Planning) ![GitHub stars](https://img.shields.io/github/stars/zjin73/Motion-Planning?style=social) — Motion planning algorithms for robotic systems.
+ 
 
 <div align="center">
 <picture>
